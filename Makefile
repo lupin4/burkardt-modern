@@ -20,8 +20,21 @@ endif
 # Original: compile as-is (Fortran 90 compat)
 FFLAGS_ORIG = -O2 -fPIC -std=legacy -fall-intrinsics -fno-underscoring -cpp
 
+# CPU floor (2026-09-13). On x86 hosts, build for x86-64-v3 = AVX2 + BMI2 +
+# FMA: Intel Haswell 2013+ / AMD Excavator-Zen+. -march=native baked the build
+# machine's AVX-512 into x86 objects, which SIGILL on CPUs without it. Every
+# other architecture keeps -march=native exactly as before -- the ARM floor is
+# not decided yet. This Makefile has no target variable, so the host arch is
+# the oracle; override with `make UNAME_M=...`.
+UNAME_M ?= $(shell uname -m)
+ifneq (,$(filter x86_64 AMD64 i686,$(UNAME_M)))
+CPU_FLOOR = -march=x86-64-v3
+else
+CPU_FLOOR = -march=native
+endif
+
 # Modern: Fortran 2018 + parallelism
-FFLAGS_MOD = -O2 -march=native -fPIC -std=f2018 -fall-intrinsics \
+FFLAGS_MOD = -O2 $(CPU_FLOOR) -fPIC -std=f2018 -fall-intrinsics \
              -fopenmp -fno-underscoring -cpp
 
 ORIG_SRC = $(shell find src/original -name "*.f90" | sort)
