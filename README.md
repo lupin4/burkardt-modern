@@ -2,26 +2,24 @@
 
 ### John Burkardt's Computational Geometry — Modernized to Fortran 2018
 
-53 libraries upgraded from Fortran 90 reference code to production-grade Fortran 2018 with parallelism, vectorization, and modern type safety.
+John Burkardt's Fortran 90 geometry libraries, cleaned up to compile as standard Fortran 2018 (`gfortran -std=f2018`), with every routine checked against his original.
 
 ---
 
 ## What Changed
 
-| Before (Burkardt original) | After (modernized) |
+| Before (Burkardt original) | After (`src/modern`) |
 |---|---|
-| `integer ( kind = 4 )` | `integer(int32)` via `iso_fortran_env` |
-| `real ( kind = 8 )` | `real(real64)` via `iso_fortran_env` |
-| Serial `do` loops | `do concurrent` where parallelizable |
-| No purity annotations | `pure` / `elemental` on all eligible routines |
-| No `intent` on many params | Explicit `intent(in/out/inout)` everywhere |
-| `implicit none` per routine | `implicit none` via module-level |
-| No `contiguous` | `contiguous` on assumed-shape arrays |
-| No OpenMP | `!$omp parallel do` on hot loops |
-| `kind = 4/8` magic numbers | Named constants from `iso_fortran_env` |
-| No `bind(C)` | `bind(C, name="...")` on all public routines |
-| Standalone subroutines | Organized into modules |
-| No error handling convention | `info` integer status codes (0 = success) |
+| `integer ( kind = 4 )` | `integer` |
+| `real ( kind = 8 )` | `double precision` |
+| `real ( x, kind = 8 )` | `dble ( x )` |
+| A copy of every utility in every file | Only the utilities that file calls |
+| `triangle_point_dist_3d` ignored the triangle's interior | Fixed |
+| `r8tris2` printed errors, and could stop the program, on bad input | Returns 0 triangles, silently |
+| The Bezier surface writers crashed | Fixed |
+
+Routines stay standalone, with no modules, and the Makefile builds them with plain lowercase symbol names.
+Not done yet: `intent`, `pure`, `bind(C)`, modules, `do concurrent` and OpenMP.
 
 ---
 
@@ -114,32 +112,23 @@
 
 ---
 
-## Modernization Status
-
-| Library | Original | Modern | Status |
-|---------|----------|--------|--------|
-| geometry | `src/original/` | `src/modern/` | Pending |
-| ... | ... | ... | ... |
-
-Each library progresses: **Original** -> **Typed** -> **Modularized** -> **Parallelized** -> **Complete**
-
----
-
 ## Build
 
 ```bash
-# Build all modernized libraries
+# Build the original and modern trees
 make all
 
-# Build specific library
-make geometry
+# Build one file
+make build/modern/core/geometry.o
 
-# Run tests (original vs modern output comparison)
+# Run tests (needs bash and python3)
 make test
-
-# Benchmark original vs modern
-make bench
 ```
+
+Link the objects you need rather than all 51 at once: many files define the same utilities. Each links
+on its own except four, which have the same gap in the originals: `sphere_delaunay` and
+`sphere_voronoi` need `stripack`, `geompack` needs `arc_cosine`, and `quad_mesh` needs
+`i4vec_sort_heap_a`.
 
 ---
 
@@ -148,10 +137,9 @@ make bench
 ```
 burkardt-modern/
 +-- src/
-|   +-- original/          Unmodified Burkardt sources (reference)
+|   +-- original/          Burkardt sources (reference)
 |   +-- modern/            Modernized Fortran 2018 sources
-|   +-- tests/             Regression tests (original == modern)
-+-- benchmarks/            Performance comparisons
+|   +-- tests/             Regression tests
 +-- scripts/               Modernization tooling
 +-- Makefile
 +-- README.md
@@ -159,28 +147,9 @@ burkardt-modern/
 
 ---
 
-## Modernization Checklist (per library)
-
-- [ ] Replace `kind = 4/8` with `iso_fortran_env` named constants
-- [ ] Add `implicit none` at module level
-- [ ] Mark `pure` / `elemental` where eligible
-- [ ] Add explicit `intent(in/out/inout)` on all parameters
-- [ ] Add `contiguous` on assumed-shape array arguments
-- [ ] Convert eligible `do` loops to `do concurrent`
-- [ ] Add `bind(C, name="...")` on public routines
-- [ ] Wrap in modules with `private` default + explicit `public`
-- [ ] Add OpenMP directives on parallelizable hot loops
-- [ ] Fix column-major access patterns where row-major is used
-- [ ] Add `info` status code return where appropriate
-- [ ] Regression test: modern output matches original output
-
----
-
 ## Why
 
-The Burkardt collection is the gold standard for computational geometry in Fortran — correct, documented, battle-tested across decades. But it's written in Fortran 90 style with no parallelism, no purity annotations, and magic `kind` numbers.
-
-This repo modernizes the code while preserving correctness. Every modernized routine is regression-tested against the original. The result: the same trusted algorithms, running faster, with compile-time safety guarantees.
+The Burkardt collection is the gold standard for computational geometry in Fortran: correct, documented and battle-tested across decades. This repo brings it to standard Fortran 2018 without changing what it computes. `make test` compares every modern routine with its original statement by statement and allows only the fixes listed in `scripts/compare_trees.py`.
 
 **Upstream for:** [forGeo](https://github.com/forKernels/forGeo) (forKernels computational geometry module)
 

@@ -1921,3 +1921,611 @@ subroutine user ( dim_num, n, seed, r )
   r(1,1:n) = radius(1:n) * cos ( angle(1:n) )
   r(2,1:n) = radius(1:n) * sin ( angle(1:n) )
 end
+
+subroutine ch_cap ( c )
+
+!*****************************************************************************80
+!
+!! CH_CAP capitalizes a single character.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    19 July 1998
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input/output, character C, the character to capitalize.
+!
+  implicit none
+
+  character c
+  integer itemp
+
+  itemp = ichar ( c )
+
+  if ( 97 <= itemp .and. itemp <= 122 ) then
+    c = char ( itemp - 32 )
+  end if
+end
+
+function ch_eqi ( c1, c2 )
+
+!*****************************************************************************80
+!
+!! CH_EQI is a case insensitive comparison of two characters for equality.
+!
+!  Example:
+!
+!    CH_EQI ( 'A', 'a' ) is .TRUE.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    28 July 2000
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, character C1, C2, the characters to compare.
+!
+!    Output, logical CH_EQI, the result of the comparison.
+!
+  implicit none
+
+  logical ch_eqi
+  character c1
+  character c1_cap
+  character c2
+  character c2_cap
+
+  c1_cap = c1
+  c2_cap = c2
+
+  call ch_cap ( c1_cap )
+  call ch_cap ( c2_cap )
+
+  if ( c1_cap == c2_cap ) then
+    ch_eqi = .true.
+  else
+    ch_eqi = .false.
+  end if
+end
+
+subroutine ch_to_digit ( c, digit )
+
+!*****************************************************************************80
+!
+!! CH_TO_DIGIT returns the integer value of a base 10 digit.
+!
+!  Example:
+!
+!     C   DIGIT
+!    ---  -----
+!    '0'    0
+!    '1'    1
+!    ...  ...
+!    '9'    9
+!    ' '    0
+!    'X'   -1
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    04 August 1999
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, character C, the decimal digit, '0' through '9' or blank
+!    are legal.
+!
+!    Output, integer DIGIT, the corresponding integer value.  
+!    If C was 'illegal', then DIGIT is -1.
+!
+  implicit none
+
+  character c
+  integer digit
+
+  if ( lge ( c, '0' ) .and. lle ( c, '9' ) ) then
+
+    digit = ichar ( c ) - 48
+
+  else if ( c == ' ' ) then
+
+    digit = 0
+
+  else
+
+    digit = -1
+
+  end if
+end
+
+subroutine get_unit ( iunit )
+
+!*****************************************************************************80
+!
+!! GET_UNIT returns a free FORTRAN unit number.
+!
+!  Discussion:
+!
+!    A "free" FORTRAN unit number is an integer between 1 and 99 which
+!    is not currently associated with an I/O device.  A free FORTRAN unit
+!    number is needed in order to open a file with the OPEN command.
+!
+!    If IUNIT = 0, then no free FORTRAN unit could be found, although
+!    all 99 units were checked (except for units 5, 6 and 9, which
+!    are commonly reserved for console I/O).
+!
+!    Otherwise, IUNIT is an integer between 1 and 99, representing a
+!    free FORTRAN unit.  Note that GET_UNIT assumes that units 5 and 6
+!    are special, and will never return those values.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    18 September 2005
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Output, integer IUNIT, the free unit number.
+!
+  implicit none
+
+  integer i
+  integer ios
+  integer iunit
+  logical lopen
+
+  iunit = 0
+
+  do i = 1, 99
+
+    if ( i /= 5 .and. i /= 6 .and. i /= 9 ) then
+
+      inquire ( unit = i, opened = lopen, iostat = ios )
+
+      if ( ios == 0 ) then
+        if ( .not. lopen ) then
+          iunit = i
+          return
+        end if
+      end if
+
+    end if
+
+  end do
+end
+
+subroutine random_initialize ( seed )
+
+!*****************************************************************************80
+!
+!! RANDOM_INITIALIZE initializes the FORTRAN90 random number seed.
+!
+!  Discussion:
+!
+!    If you don't initialize the random number generator, its behavior
+!    is not specified.  If you initialize it simply by:
+!
+!      call random_seed ( )
+!
+!    its behavior is not specified.  On the DEC ALPHA, if that's all you
+!    do, the same random number sequence is returned.  In order to actually
+!    try to scramble up the random number generator a bit, this routine
+!    goes through the tedious process of getting the size of the random
+!    number seed, making up values based on the current time, and setting
+!    the random number seed.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    27 July 2004
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer SEED, the value used to initialize the random 
+!    number generator.
+!
+  implicit none
+
+  logical, parameter :: DEBUG = .false.
+  integer seed
+  integer , allocatable :: seed_vector(:)
+  integer seed_size
+!
+!  Initialize the random number seed.
+!
+  call random_seed ( )
+!
+!  Determine the size of the random number seed.
+!
+  call random_seed ( size = seed_size )
+!
+!  Allocate a seed of the right size.
+!
+  allocate ( seed_vector(seed_size) )
+
+  if ( DEBUG ) then
+    write ( *, '(a)' ) ' '
+    write ( *, '(a)' ) 'RANDOM_INITIALIZE'
+    write ( *, '(a,i20)' ) '  Initialize RANDOM_NUMBER, user SEED = ', seed
+  end if
+!
+!  Now set the seed.
+!
+  seed_vector(1:seed_size) = seed
+
+  call random_seed ( put = seed_vector(1:seed_size) )
+!
+!  Free up the seed space.
+!
+  deallocate ( seed_vector )
+end
+
+subroutine s_to_r8 ( s, r, ierror, lchar )
+
+!*****************************************************************************80
+!
+!! S_TO_R8 reads an R8 from a string.
+!
+!  Discussion:
+!
+!    This routine will read as many characters as possible until it reaches
+!    the end of the string, or encounters a character which cannot be
+!    part of the real number.
+!
+!    Legal input is:
+!
+!       1 blanks,
+!       2 '+' or '-' sign,
+!       2.5 spaces
+!       3 integer part,
+!       4 decimal point,
+!       5 fraction part,
+!       6 'E' or 'e' or 'D' or 'd', exponent marker,
+!       7 exponent sign,
+!       8 exponent integer part,
+!       9 exponent decimal point,
+!      10 exponent fraction part,
+!      11 blanks,
+!      12 final comma or semicolon.
+!
+!    with most quantities optional.
+!
+!  Example:
+!
+!    S                 R
+!
+!    '1'               1.0
+!    '     1   '       1.0
+!    '1A'              1.0
+!    '12,34,56'        12.0
+!    '  34 7'          34.0
+!    '-1E2ABCD'        -100.0
+!    '-1X2ABCD'        -1.0
+!    ' 2E-1'           0.2
+!    '23.45'           23.45
+!    '-4.2E+2'         -420.0
+!    '17d2'            1700.0
+!    '-14e-2'         -0.14
+!    'e2'              100.0
+!    '-12.73e-9.23'   -12.73 * 10.0^(-9.23)
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    12 February 2001
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, character ( len = * ) S, the string containing the
+!    data to be read.  Reading will begin at position 1 and
+!    terminate at the end of the string, or when no more
+!    characters can be read to form a legal real.  Blanks,
+!    commas, or other nonnumeric data will, in particular,
+!    cause the conversion to halt.
+!
+!    Output, double precision R, the real value that was read from the string.
+!
+!    Output, integer IERROR, error flag.
+!    0, no errors occurred.
+!    1, 2, 6 or 7, the input number was garbled.  The
+!    value of IERROR is the last type of input successfully
+!    read.  For instance, 1 means initial blanks, 2 means
+!    a plus or minus sign, and so on.
+!
+!    Output, integer LCHAR, the number of characters read from
+!    the string to form the number, including any terminating
+!    characters such as a trailing comma or blanks.
+!
+  implicit none
+
+  logical ch_eqi
+  character c
+  integer ierror
+  integer ihave
+  integer isgn
+  integer iterm
+  integer jbot
+  integer jsgn
+  integer jtop
+  integer lchar
+  integer nchar
+  integer ndig
+  double precision r
+  double precision rbot
+  double precision rexp
+  double precision rtop
+  character ( len = * ) s
+  character, parameter :: TAB = char ( 9 )
+
+  nchar = len_trim ( s )
+  ierror = 0
+  r = 0.0
+  lchar = - 1
+  isgn = 1
+  rtop = 0.0
+  rbot = 1.0
+  jsgn = 1
+  jtop = 0
+  jbot = 1
+  ihave = 1
+  iterm = 0
+
+  do
+
+    lchar = lchar + 1
+    c = s(lchar+1:lchar+1)
+!
+!  Blank or TAB character.
+!
+    if ( c == ' ' .or. c == TAB ) then
+
+      if ( ihave == 2 ) then
+
+      else if ( ihave == 6 .or. ihave == 7 ) then
+        iterm = 1
+      else if ( 1 < ihave ) then
+        ihave = 11
+      end if
+!
+!  Comma.
+!
+    else if ( c == ',' .or. c == ';' ) then
+
+      if ( ihave /= 1 ) then
+        iterm = 1
+        ihave = 12
+        lchar = lchar + 1
+      end if
+!
+!  Minus sign.
+!
+    else if ( c == '-' ) then
+
+      if ( ihave == 1 ) then
+        ihave = 2
+        isgn = - 1
+      else if ( ihave == 6 ) then
+        ihave = 7
+        jsgn = - 1
+      else
+        iterm = 1
+      end if
+!
+!  Plus sign.
+!
+    else if ( c == '+' ) then
+
+      if ( ihave == 1 ) then
+        ihave = 2
+      else if ( ihave == 6 ) then
+        ihave = 7
+      else
+        iterm = 1
+      end if
+!
+!  Decimal point.
+!
+    else if ( c == '.' ) then
+
+      if ( ihave < 4 ) then
+        ihave = 4
+      else if ( 6 <= ihave .and. ihave <= 8 ) then
+        ihave = 9
+      else
+        iterm = 1
+      end if
+!
+!  Exponent marker.
+!
+    else if ( ch_eqi ( c, 'E' ) .or. ch_eqi ( c, 'D' ) ) then
+
+      if ( ihave < 6 ) then
+        ihave = 6
+      else
+        iterm = 1
+      end if
+!
+!  Digit.
+!
+    else if ( ihave < 11 .and. lge ( c, '0' ) .and. lle ( c, '9' ) ) then
+
+      if ( ihave <= 2 ) then
+        ihave = 3
+      else if ( ihave == 4 ) then
+        ihave = 5
+      else if ( ihave == 6 .or. ihave == 7 ) then
+        ihave = 8
+      else if ( ihave == 9 ) then
+        ihave = 10
+      end if
+
+      call ch_to_digit ( c, ndig )
+
+      if ( ihave == 3 ) then
+        rtop = dble ( 10.0 ) * rtop + dble ( ndig )
+      else if ( ihave == 5 ) then
+        rtop = dble ( 10.0 ) * rtop + dble ( ndig )
+        rbot = dble ( 10.0 ) * rbot
+      else if ( ihave == 8 ) then
+        jtop = 10 * jtop + ndig
+      else if ( ihave == 10 ) then
+        jtop = 10 * jtop + ndig
+        jbot = 10 * jbot
+      end if
+!
+!  Anything else is regarded as a terminator.
+!
+    else
+      iterm = 1
+    end if
+!
+!  If we haven't seen a terminator, and we haven't examined the
+!  entire string, go get the next character.
+!
+    if ( iterm == 1 .or. nchar <= lchar+1 ) then
+      exit
+    end if
+
+  end do
+!
+!  If we haven't seen a terminator, and we have examined the
+!  entire string, then we're done, and LCHAR is equal to NCHAR.
+!
+  if ( iterm /= 1 .and. lchar+1 == nchar ) then
+    lchar = nchar
+  end if
+!
+!  Number seems to have terminated.  Have we got a legal number?
+!  Not if we terminated in states 1, 2, 6 or 7!
+!
+  if ( ihave == 1 .or. ihave == 2 .or. ihave == 6 .or. ihave == 7 ) then
+
+    ierror = ihave
+
+    return
+  end if
+!
+!  Number seems OK.  Form it.
+!
+  if ( jtop == 0 ) then
+    rexp = 1.0
+  else
+
+    if ( jbot == 1 ) then
+      rexp = dble ( 10.0 )**( jsgn * jtop )
+    else
+      rexp = jsgn * jtop
+      rexp = rexp / jbot
+      rexp = dble ( 10.0 )**rexp
+    end if
+
+  end if
+
+  r = isgn * rexp * rtop / rbot
+end
+
+subroutine s_to_r8vec ( s, n, rvec, ierror )
+
+!*****************************************************************************80
+!
+!! S_TO_R8VEC reads an R8VEC from a string.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license. 
+!
+!  Modified:
+!
+!    19 February 2001
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, character ( len = * ) S, the string to be read.
+!
+!    Input, integer N, the number of values expected.
+!
+!    Output, double precision RVEC(N), the values read from the string.
+!
+!    Output, integer IERROR, error flag.
+!    0, no errors occurred.
+!    -K, could not read data for entries -K through N.
+!
+  implicit none
+
+  integer n
+
+  integer i
+  integer ierror
+  integer ilo
+  integer lchar
+  double precision rvec(n)
+  character ( len = * ) s
+
+  i = 0
+
+  ilo = 1
+
+  do while ( i < n )
+
+    i = i + 1
+
+    call s_to_r8 ( s(ilo:), rvec(i), ierror, lchar )
+
+    if ( ierror /= 0 ) then
+      ierror = -i
+      exit
+    end if
+
+    ilo = ilo + lchar
+
+  end do
+end

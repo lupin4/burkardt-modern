@@ -8,7 +8,7 @@ Mechanical transforms (safe, preserves semantics):
      — validated against body usage to avoid incorrect annotations
   3. Replace 2.0D+00 literals with 2.0_real64
   4. Wrap in module with implicit none, private default
-  5. Remove timestamp/get_unit/r8mat_write/r8vec_print utility copies
+  5. Remove timestamp/get_unit/r8mat_write/r8vec_print utility copies nothing calls
   6. Strip trailing 'return' before 'end'
 
 Usage:
@@ -21,7 +21,7 @@ import os
 import sys
 from pathlib import Path
 
-# Utilities that appear in many files — skip them (they'll be in a shared module)
+# Utilities that appear in many files — skipped where nothing in the file calls them
 SKIP_ROUTINES = {
     'timestamp', 'get_unit', 'get_seed', 'random_initialize',
     'r8mat_write', 'r8vec_print', 'r83vec_print_part', 'r8mat_print',
@@ -37,19 +37,20 @@ SKIP_ROUTINES = {
     'ch_to_digit', 'word_next_read',
 }
 
-# Exceptions to SKIP_ROUTINES, per source file.
-#
-# A skipped utility still has to exist if a KEPT routine calls it. geometry.f90
-# keeps points_plot, which calls get_unit — stripping get_unit leaves the tree
-# unlinkable ("Undefined symbols: _get_unit, referenced from _points_plot").
-#
-# This was previously fixed by hand-editing src/modern/core/geometry.f90
-# (commit 902c596, "get_unit restored"), which regenerating silently undid.
-# Declaring it here means the exception survives `Regenerate all 53 sources`.
-# One owning file per utility, so no duplicate symbol is reintroduced.
-FORCE_KEEP = {
-    'geometry.f90': {'get_unit'},
-}
+
+def needed(routines):
+    """Names to keep: everything not skipped, plus each skipped utility a kept
+    routine calls (directly or through another utility). Every file then links
+    on its own, as Burkardt's do."""
+    text = dict(routines)
+    keep = {name for name in text if name not in SKIP_ROUTINES}
+    work = list(keep)
+    while work:
+        code = re.sub(r"'.*?'|!.*", '', text[work.pop()]).lower()
+        new = (set(re.findall(r'\w+', code)) & text.keys()) - keep
+        keep |= new
+        work += new
+    return keep
 
 
 def parse_routines(content):
@@ -329,9 +330,8 @@ def modernize_file(input_path, output_path):
     if not routines:
         return 0
 
-    forced = FORCE_KEEP.get(Path(input_path).name, set())
-    keep = [(name, text) for name, text in routines
-            if name not in SKIP_ROUTINES or name in forced]
+    names = needed(routines)
+    keep = [(name, text) for name, text in routines if name in names]
     if not keep:
         return 0
 

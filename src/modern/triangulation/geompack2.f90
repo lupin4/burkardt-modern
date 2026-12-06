@@ -13688,3 +13688,110 @@ subroutine xline ( xv1, yv1, xv2, yv2, xw1, yw1, xw2, yw2, dv, dw, xu, &
 
   parall = .false.
 end
+
+subroutine i4mat_print ( lda, m, n, a, title )
+
+!*****************************************************************************80
+!
+!! I4MAT_PRINT prints an I4MAT.
+!
+!  Modified:
+!
+!    08 July 2001
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer LDA, the leading dimension of A.
+!
+!    Input, integer M, the number of rows in A.
+!
+!    Input, integer N, the number of columns in A.
+!
+!    Input, integer A(LDA,N), the matrix to be printed.
+!
+!    Input, character ( len = * ) TITLE, a title.
+!
+  integer lda
+  integer n
+
+  integer a(lda,n)
+  integer i
+  integer j
+  integer jhi
+  integer jlo
+  integer m
+  character ( len = * ) title
+
+  if ( title /= ' ' ) then
+    write ( *, '(a)' ) ' '
+    write ( *, '(a)' ) trim ( title )
+  end if
+
+  do jlo = 1, n, 10
+    jhi = min ( jlo + 9, n )
+    write ( *, '(a)' ) ' '
+    write ( *, '(6x,10(i7))' ) ( j, j = jlo, jhi )
+    write ( *, '(a)' ) ' '
+    do i = 1, m
+      write ( *, '(i6,10i7)' ) i, a(i,jlo:jhi)
+    end do
+  end do
+end
+
+subroutine r8mat_print ( lda, m, n, a, title )
+
+!*****************************************************************************80
+!
+!! R8MAT_PRINT prints an R8MAT.
+!
+!  Modified:
+!
+!    08 July 2001
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer LDA, the leading dimension of A.
+!
+!    Input, integer M, the number of rows in A.
+!
+!    Input, integer N, the number of columns in A.
+!
+!    Input, double precision A(LDA,N), the matrix to be printed.
+!
+!    Input, character ( len = * ) TITLE, a title to be printed first.
+!    TITLE may be blank.
+!
+  integer lda
+  integer n
+
+  double precision a(lda,n)
+  integer i
+  integer j
+  integer jhi
+  integer jlo
+  integer m
+  character ( len = * ) title
+
+  if ( title /= ' ' ) then
+    write ( *, '(a)' ) ' '
+    write ( *, '(a)' ) trim ( title )
+  end if
+
+  do jlo = 1, n, 5
+    jhi = min ( jlo + 4, n )
+    write ( *, '(a)' ) ' '
+    write ( *, '(6x,5(i7,7x))' ) ( j, j = jlo, jhi )
+    write ( *, '(a)' ) ' '
+    do i = 1, m
+      write ( *, '(i6,5g14.6)' ) i, a(i,jlo:jhi)
+    end do
+  end do
+end

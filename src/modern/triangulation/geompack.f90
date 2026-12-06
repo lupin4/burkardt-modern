@@ -3552,3 +3552,327 @@ subroutine vbedg ( x, y, node_num, node_xy, triangle_num, triangle_node, &
   ltri = t
   ledg = e
 end
+
+subroutine get_unit ( iunit )
+
+!*****************************************************************************80
+!
+!! GET_UNIT returns a free FORTRAN unit number.
+!
+!  Discussion:
+!
+!    A "free" FORTRAN unit number is avalue between 1 and 99 which
+!    is not currently associated with an I/O device.  A free FORTRAN unit
+!    number is needed in order to open a file with the OPEN command.
+!
+!    If IUNIT = 0, then no free FORTRAN unit could be found, although
+!    all 99 units were checked (except for units 5, 6 and 9, which
+!    are commonly reserved for console I/O).
+!
+!    Otherwise, IUNIT is a value between 1 and 99, representing a
+!    free FORTRAN unit.  Note that GET_UNIT assumes that units 5 and 6
+!    are special, and will never return those values.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    18 September 2005
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Output, integer IUNIT, the free unit number.
+!
+  implicit none
+
+  integer i
+  integer ios
+  integer iunit
+  logical lopen
+
+  iunit = 0
+
+  do i = 1, 99
+
+    if ( i /= 5 .and. i /= 6 .and. i /= 9 ) then
+
+      inquire ( unit = i, opened = lopen, iostat = ios )
+
+      if ( ios == 0 ) then
+        if ( .not. lopen ) then
+          iunit = i
+          return
+        end if
+      end if
+
+    end if
+
+  end do
+end
+
+subroutine i4mat_transpose_print ( m, n, a, title )
+
+!*****************************************************************************80
+!
+!! I4MAT_TRANSPOSE_PRINT prints an I4MAT, transposed.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    09 February 2005
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer M, N, the number of rows and columns.
+!
+!    Input, integer A(M,N), an M by N matrix to be printed.
+!
+!    Input, character ( len = * ) TITLE, an optional title.
+!
+  implicit none
+
+  integer m
+  integer n
+
+  integer a(m,n)
+  character ( len = * ) title
+
+  call i4mat_transpose_print_some ( m, n, a, 1, 1, m, n, title )
+end
+
+subroutine i4mat_transpose_print_some ( m, n, a, ilo, jlo, ihi, jhi, title )
+
+!*****************************************************************************80
+!
+!! I4MAT_TRANSPOSE_PRINT_SOME prints some of the transpose of an I4MAT.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    09 February 2005
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer M, N, the number of rows and columns.
+!
+!    Input, integer A(M,N), an M by N matrix to be printed.
+!
+!    Input, integer ILO, JLO, the first row and column to print.
+!
+!    Input, integer IHI, JHI, the last row and column to print.
+!
+!    Input, character ( len = * ) TITLE, an optional title.
+!
+  implicit none
+
+  integer , parameter :: incx = 10
+  integer m
+  integer n
+
+  integer a(m,n)
+  character ( len = 7 ) ctemp(incx)
+  integer i
+  integer i2
+  integer i2hi
+  integer i2lo
+  integer ihi
+  integer ilo
+  integer inc
+  integer j
+  integer j2hi
+  integer j2lo
+  integer jhi
+  integer jlo
+  character ( len = * ) title
+
+  if ( 0 < len_trim ( title ) ) then
+    write ( *, '(a)' ) ' '
+    write ( *, '(a)' ) trim ( title )
+  end if
+
+  do i2lo = max ( ilo, 1 ), min ( ihi, m ), incx
+
+    i2hi = i2lo + incx - 1
+    i2hi = min ( i2hi, m )
+    i2hi = min ( i2hi, ihi )
+
+    inc = i2hi + 1 - i2lo
+
+    write ( *, '(a)' ) ' '
+
+    do i = i2lo, i2hi
+      i2 = i + 1 - i2lo
+      write ( ctemp(i2), '(i7)') i
+    end do
+
+    write ( *, '(''  Row '',10a7)' ) ctemp(1:inc)
+    write ( *, '(a)' ) '  Col'
+    write ( *, '(a)' ) ' '
+
+    j2lo = max ( jlo, 1 )
+    j2hi = min ( jhi, n )
+
+    do j = j2lo, j2hi
+
+      do i2 = 1, inc
+
+        i = i2lo - 1 + i2
+
+        write ( ctemp(i2), '(i7)' ) a(i,j)
+
+      end do
+
+      write ( *, '(i5,1x,10a7)' ) j, ( ctemp(i), i = 1, inc )
+
+    end do
+
+  end do
+end
+
+subroutine r8mat_transpose_print ( m, n, a, title )
+
+!*****************************************************************************80
+!
+!! R8MAT_TRANSPOSE_PRINT prints an R8MAT, transposed.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    14 June 2004
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer M, N, the number of rows and columns.
+!
+!    Input, double precision A(M,N), an M by N matrix to be printed.
+!
+!    Input, character ( len = * ) TITLE, an optional title.
+!
+  implicit none
+
+  integer m
+  integer n
+
+  double precision a(m,n)
+  character ( len = * ) title
+
+  call r8mat_transpose_print_some ( m, n, a, 1, 1, m, n, title )
+end
+
+subroutine r8mat_transpose_print_some ( m, n, a, ilo, jlo, ihi, jhi, title )
+
+!*****************************************************************************80
+!
+!! R8MAT_TRANSPOSE_PRINT_SOME prints some of an R8MAT, transposed.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    14 June 2004
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, integer M, N, the number of rows and columns.
+!
+!    Input, double precision A(M,N), an M by N matrix to be printed.
+!
+!    Input, integer ILO, JLO, the first row and column to print.
+!
+!    Input, integer IHI, JHI, the last row and column to print.
+!
+!    Input, character ( len = * ) TITLE, an optional title.
+!
+  implicit none
+
+  integer , parameter :: incx = 5
+  integer m
+  integer n
+
+  double precision a(m,n)
+  character ( len = 14 ) ctemp(incx)
+  integer i
+  integer i2
+  integer i2hi
+  integer i2lo
+  integer ihi
+  integer ilo
+  integer inc
+  integer j
+  integer j2hi
+  integer j2lo
+  integer jhi
+  integer jlo
+  character ( len = * ) title
+
+  write ( *, '(a)' ) ' '
+  write ( *, '(a)' ) trim ( title )
+
+  do i2lo = max ( ilo, 1 ), min ( ihi, m ), incx
+
+    i2hi = i2lo + incx - 1
+    i2hi = min ( i2hi, m )
+    i2hi = min ( i2hi, ihi )
+
+    inc = i2hi + 1 - i2lo
+
+    write ( *, '(a)' ) ' '
+
+    do i = i2lo, i2hi
+      i2 = i + 1 - i2lo
+      write ( ctemp(i2), '(i7,7x)') i
+    end do
+
+    write ( *, '(''  Row   '',5a14)' ) ctemp(1:inc)
+    write ( *, '(a)' ) '  Col'
+    write ( *, '(a)' ) ' '
+
+    j2lo = max ( jlo, 1 )
+    j2hi = min ( jhi, n )
+
+    do j = j2lo, j2hi
+
+      do i2 = 1, inc
+        i = i2lo - 1 + i2
+        write ( ctemp(i2), '(g14.6)' ) a(i,j)
+      end do
+
+      write ( *, '(i5,1x,5a14)' ) j, ( ctemp(i), i = 1, inc )
+
+    end do
+
+  end do
+end
