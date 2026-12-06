@@ -2104,6 +2104,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
   tol = 100.0D+00 * epsilon ( tol )
 
   ierr = 0
+  triangle_num = 0
 !
 !  Sort the vertices by increasing (x,y).
 !
@@ -2135,13 +2136,6 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
     end do
 
     if ( k == 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a,i8)' ) '  Fails for point number I = ', i
-      write ( *, '(a,i8)' ) '  M = ', m
-      write ( *, '(a,i8)' ) '  M1 = ', m1
-      write ( *, '(a,2g14.6)' ) '  X,Y(M)  = ', node_xy(1:2,m)
-      write ( *, '(a,2g14.6)' ) '  X,Y(M1) = ', node_xy(1:2,m1)
       ierr = 224
       return
     end if
@@ -2158,8 +2152,6 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
   do
 
     if ( node_num < j ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
       ierr = 225
       return
     end if
@@ -2293,9 +2285,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
 
       if ( node_num < top ) then
         ierr = 8
-        write ( *, '(a)' ) ' '
-        write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-        write ( *, '(a)' ) '  Stack overflow.'
+        triangle_num = 0
         return
       end if
 
@@ -2317,9 +2307,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
       triangle_node, triangle_neighbor, stack, ierr )
 
     if ( ierr /= 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a)' ) '  Error return from SWAPEC.'
+      triangle_num = 0
       return
     end if
 
