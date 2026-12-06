@@ -1,6 +1,6 @@
 !> geompack3 — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function angle ( xa, ya, xb, yb, xc, yc )

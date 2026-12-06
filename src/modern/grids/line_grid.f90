@@ -1,6 +1,6 @@
 !> line_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine line_grid ( n, a, b, c, x )
@@ -22,7 +22,7 @@ subroutine line_grid ( n, a, b, c, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

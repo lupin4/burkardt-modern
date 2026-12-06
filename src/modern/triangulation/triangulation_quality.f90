@@ -1,6 +1,6 @@
 !> triangulation_quality — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine alpha_measure ( n, z, element_order, element_num, element_node, &
@@ -26,7 +26,7 @@ subroutine alpha_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -190,7 +190,7 @@ function arc_cosine ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -245,7 +245,7 @@ subroutine area_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -403,7 +403,7 @@ subroutine bandwidth_mesh ( element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -481,7 +481,7 @@ subroutine mesh_base_one ( node_num, element_order, element_num, element_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -589,7 +589,7 @@ subroutine q_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

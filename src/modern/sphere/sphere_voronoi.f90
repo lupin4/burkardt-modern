@@ -1,6 +1,6 @@
 !> sphere_voronoi — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine stripack_interface ( point_file_name )
@@ -16,7 +16,7 @@ subroutine stripack_interface ( point_file_name )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -236,7 +236,7 @@ subroutine poly_count ( n, lend, lptr, listc, side_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -351,7 +351,7 @@ subroutine poly_count_max ( n, lend, lptr, listc, side_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -433,7 +433,7 @@ subroutine vr_to_xyzf ( n, xc, yc, zc, listc, lptr, lend, point_file_name )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -592,7 +592,7 @@ subroutine xyz_read ( point_file_name, n, x, y, z, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

@@ -1,6 +1,6 @@
 !> tetrahedron_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine tetrahedron_grid ( n, t, ng, tg )
@@ -20,7 +20,7 @@ subroutine tetrahedron_grid ( n, t, ng, tg )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -77,7 +77,7 @@ subroutine tetrahedron_grid_count ( n, ng )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

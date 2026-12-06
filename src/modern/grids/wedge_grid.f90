@@ -1,6 +1,6 @@
 !> wedge_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine wedge_grid ( n, ng, g )  
@@ -19,7 +19,7 @@ subroutine wedge_grid ( n, ng, g )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -97,7 +97,7 @@ subroutine wedge_grid_size ( n, ng )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -130,7 +130,7 @@ subroutine wedge_grid_plot ( n, ng, g, header )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -283,7 +283,7 @@ subroutine wedge_vertices ( v1, v2, v3, v4, v5, v6 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

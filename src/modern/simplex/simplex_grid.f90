@@ -1,6 +1,6 @@
 !> simplex_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine comp_next_grlex ( kc, xc )
@@ -43,7 +43,7 @@ subroutine comp_next_grlex ( kc, xc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -132,7 +132,7 @@ subroutine comp_random ( n, k, seed, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -201,7 +201,7 @@ function i4_uniform_ab ( a, b, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -300,7 +300,7 @@ subroutine ksub_random ( n, k, seed, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -466,7 +466,7 @@ subroutine simplex_grid_index_all ( m, n, ng, grid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -556,7 +556,7 @@ subroutine simplex_grid_index_next ( m, n, g )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -593,7 +593,7 @@ subroutine simplex_grid_index_sample ( m, n, seed, g )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -647,7 +647,7 @@ subroutine simplex_grid_index_to_point ( m, n, ng, g, v, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -709,7 +709,7 @@ subroutine simplex_grid_size ( m, n, ng )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

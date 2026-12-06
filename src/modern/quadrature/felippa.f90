@@ -1,6 +1,6 @@
 !> felippa — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine comp_next ( n, k, a, more, h, t )
@@ -72,7 +72,7 @@ subroutine comp_next ( n, k, a, more, h, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -620,7 +620,7 @@ subroutine line_unit_o01 ( w, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -673,7 +673,7 @@ subroutine line_unit_o02 ( w, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -728,7 +728,7 @@ subroutine line_unit_o03 ( w, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -785,7 +785,7 @@ subroutine line_unit_o04 ( w, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -844,7 +844,7 @@ subroutine line_unit_o05 ( w, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1078,7 +1078,7 @@ subroutine monomial_value ( dim_num, point_num, expon, x, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1141,7 +1141,7 @@ subroutine pyra_unit_monomial ( expon, value )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1270,7 +1270,7 @@ subroutine pyra_unit_o01 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1330,7 +1330,7 @@ subroutine pyra_unit_o05 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1408,7 +1408,7 @@ subroutine pyra_unit_o06 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1490,7 +1490,7 @@ subroutine pyra_unit_o08 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1580,7 +1580,7 @@ subroutine pyra_unit_o08b ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1670,7 +1670,7 @@ subroutine pyra_unit_o09 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1764,7 +1764,7 @@ subroutine pyra_unit_o13 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1874,7 +1874,7 @@ subroutine pyra_unit_o18 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2004,7 +2004,7 @@ subroutine pyra_unit_o27 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2170,7 +2170,7 @@ subroutine pyra_unit_o48 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2624,7 +2624,7 @@ function pyra_unit_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3012,7 +3012,7 @@ function r8_choose ( n, k )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3083,7 +3083,7 @@ function r8_mop ( i )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3119,7 +3119,7 @@ function r8mat_det_4d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3242,7 +3242,7 @@ subroutine r8vec_direct_product ( factor_index, factor_order, factor_value, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3404,7 +3404,7 @@ subroutine r8vec_direct_product2 ( factor_index, factor_order, factor_value, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3505,7 +3505,7 @@ subroutine subcomp_next ( n, k, a, more, h, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3605,7 +3605,7 @@ subroutine tetr_unit_monomial ( expon, value )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3736,7 +3736,7 @@ subroutine tetr_unit_o01 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3793,7 +3793,7 @@ subroutine tetr_unit_o04 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3862,7 +3862,7 @@ subroutine tetr_unit_o08 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3948,7 +3948,7 @@ subroutine tetr_unit_o08b ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4034,7 +4034,7 @@ subroutine tetr_unit_o14 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4144,7 +4144,7 @@ subroutine tetr_unit_o14b ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4254,7 +4254,7 @@ subroutine tetr_unit_o15 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4368,7 +4368,7 @@ subroutine tetr_unit_o15b ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4482,7 +4482,7 @@ subroutine tetr_unit_o24 ( w, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4815,7 +4815,7 @@ function tetr_unit_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4862,7 +4862,7 @@ subroutine trig_unit_monomial ( expon, value )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4983,7 +4983,7 @@ subroutine trig_unit_o01 ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5041,7 +5041,7 @@ subroutine trig_unit_o03 ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5105,7 +5105,7 @@ subroutine trig_unit_o03b ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5169,7 +5169,7 @@ subroutine trig_unit_o06 ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5242,7 +5242,7 @@ subroutine trig_unit_o06b ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5315,7 +5315,7 @@ subroutine trig_unit_o07 ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5391,7 +5391,7 @@ subroutine trig_unit_o12 ( w, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5636,7 +5636,7 @@ function trig_unit_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

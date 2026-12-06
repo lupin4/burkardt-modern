@@ -1,6 +1,6 @@
 !> sphere_delaunay — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine stripack_interface ( point_file_name )
@@ -16,7 +16,7 @@ subroutine stripack_interface ( point_file_name )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -224,7 +224,7 @@ subroutine tr_to_xyzl ( n, x, y, z, list, lptr, lend, point_file_name )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -352,7 +352,7 @@ subroutine xyz_read ( point_file_name, n, x, y, z, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

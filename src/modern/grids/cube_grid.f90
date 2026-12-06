@@ -1,6 +1,6 @@
 !> cube_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine cube_grid ( n, ns, a, b, c, x )
@@ -25,7 +25,7 @@ subroutine cube_grid ( n, ns, a, b, c, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -194,7 +194,7 @@ subroutine r8vec_direct_product ( factor_index, factor_order, factor_value, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

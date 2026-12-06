@@ -1,6 +1,6 @@
 !> tri_surface_io — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine tri_surface_print ( node_file_name, triangle_file_name, dim_num, &
@@ -12,7 +12,7 @@ subroutine tri_surface_print ( node_file_name, triangle_file_name, dim_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -70,7 +70,7 @@ subroutine tri_surface_read ( node_file_name, triangle_file_name, dim_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -127,7 +127,7 @@ subroutine tri_surface_size ( node_file_name, triangle_file_name, dim_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -195,7 +195,7 @@ subroutine tri_surface_size_print ( node_file_name, triangle_file_name, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -250,7 +250,7 @@ subroutine tri_surface_write ( node_file_name, triangle_file_name, dim_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

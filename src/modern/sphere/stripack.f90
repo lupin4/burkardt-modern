@@ -1,6 +1,8 @@
 !> stripack — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's FORTRAN90 version of STRIPACK, Robert Renka's
+!> ACM TOMS Algorithm 772. Renka's routines (no licence line) are under the ACM
+!> Software License, not Burkardt's; his own additions say MIT in their headers.
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine addnod ( nst, k, x, y, z, list, lptr, lend, lnew, ier )
@@ -281,7 +283,7 @@ function arc_cosine ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4794,7 +4796,7 @@ subroutine r83vec_normalize ( n, x, y, z )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7821,7 +7823,7 @@ subroutine voronoi_poly_count ( n, lend, lptr, listc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
