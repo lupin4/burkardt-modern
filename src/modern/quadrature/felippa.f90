@@ -6165,3 +6165,145 @@ subroutine wedg_unit_write_test ( )
 
   end do
 end
+
+subroutine get_unit ( iunit )
+
+!*****************************************************************************80
+!
+!! GET_UNIT returns a free FORTRAN unit number.
+!
+!  Discussion:
+!
+!    A "free" FORTRAN unit number is an integer between 1 and 99 which
+!    is not currently associated with an I/O device.  A free FORTRAN unit
+!    number is needed in order to open a file with the OPEN command.
+!
+!    If IUNIT = 0, then no free FORTRAN unit could be found, although
+!    all 99 units were checked (except for units 5, 6 and 9, which
+!    are commonly reserved for console I/O).
+!
+!    Otherwise, IUNIT is an integer between 1 and 99, representing a
+!    free FORTRAN unit.  Note that GET_UNIT assumes that units 5 and 6
+!    are special, and will never return those values.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    26 October 2008
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Output, integer IUNIT, the free unit number.
+!
+  implicit none
+
+  integer i
+  integer ios
+  integer iunit
+  logical lopen
+
+  iunit = 0
+
+  do i = 1, 99
+
+    if ( i /= 5 .and. i /= 6 .and. i /= 9 ) then
+
+      inquire ( unit = i, opened = lopen, iostat = ios )
+
+      if ( ios == 0 ) then
+        if ( .not. lopen ) then
+          iunit = i
+          return
+        end if
+      end if
+
+    end if
+
+  end do
+end
+
+subroutine r8mat_write ( output_filename, m, n, table )
+
+!*****************************************************************************80
+!
+!! R8MAT_WRITE writes an R8MAT file.
+!
+!  Licensing:
+!
+!    This code is distributed under the MIT license.
+!
+!  Modified:
+!
+!    31 May 2009
+!
+!  Author:
+!
+!    John Burkardt
+!
+!  Parameters:
+!
+!    Input, character ( len = * ) OUTPUT_FILENAME, the output file name.
+!
+!    Input, integer M, the spatial dimension.
+!
+!    Input, integer N, the number of points.
+!
+!    Input, double precision TABLE(M,N), the table data.
+!
+  implicit none
+
+  integer m
+  integer n
+
+  integer j
+  character ( len = * ) output_filename
+  integer output_status
+  integer output_unit
+  character ( len = 30 ) string
+  double precision table(m,n)
+!
+!  Open the file.
+!
+  call get_unit ( output_unit )
+
+  open ( unit = output_unit, file = output_filename, &
+    status = 'replace', iostat = output_status )
+
+  if ( output_status /= 0 ) then
+    write ( *, '(a)' ) ' '
+    write ( *, '(a)' ) 'R8MAT_WRITE - Fatal error!'
+    write ( *, '(a,i8)' ) '  Could not open the output file "' // &
+      trim ( output_filename ) // '" on unit ', output_unit
+    output_unit = -1
+    stop 1
+  end if
+!
+!  Create a format string.
+!
+!  For greater precision in the output file, try:
+!
+!                                            '(', m, 'g', 24, '.', 16, ')'
+!
+  if ( 0 < m .and. 0 < n ) then
+
+    write ( string, '(a1,i8,a1,i8,a1,i8,a1)' ) '(', m, 'g', 24, '.', 16, ')'
+!
+!  Write the data.
+!
+    do j = 1, n
+      write ( output_unit, string ) table(1:m,j)
+    end do
+
+  end if
+!
+!  Close the file.
+!
+  close ( unit = output_unit )
+end

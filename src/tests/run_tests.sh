@@ -8,7 +8,10 @@
 #      exits non-zero if one is violated. A diff alone cannot catch a bug the
 #      two trees SHARE; this layer can.
 #
-# Both must pass.
+#   3. SOURCE — every modern routine matches its original statement by statement,
+#      apart from the deliberate fixes listed in scripts/compare_trees.py.
+#
+# All must pass.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 
@@ -86,7 +89,10 @@ else
   fail=1
 fi
 
-# --- 3. r8tris2 quiet (modern only) ----------------------------------------
+# --- 3. source ---------------------------------------------------------------
+python3 -B scripts/compare_trees.py || fail=1
+
+# --- 4. r8tris2 quiet (modern only) ----------------------------------------
 # Mirrors forGeo ed49aa9: bad input returns 0 triangles, prints nothing, never
 # stops. src/original keeps Burkardt's print-and-STOP, so it is not run here.
 for f in geompack triangulation; do

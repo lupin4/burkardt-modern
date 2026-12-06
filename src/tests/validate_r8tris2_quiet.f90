@@ -41,24 +41,9 @@ contains
   end subroutine
 end program
 
-! Stubs for what geompack.o / triangulation.o reference outside R8TRIS2, so the
-! test links against one object alone (with geometry.o and sphere_quad.o the
-! link fails on duplicate helpers). The modern tree defines no
-! *_transpose_print at all. If R8TRIS2 ever called one of these, the square
-! case would come out wrong.
-integer function get_unit ( )
-  get_unit = 0
-end function
+! geompack.o calls ARC_COSINE, which Burkardt's geompack.f90 does not define
+! either. R8TRIS2 never reaches it.
 double precision function arc_cosine ( c )
   double precision :: c
   arc_cosine = 0d0
 end function
-subroutine i4mat_transpose_print ( m, n, a, title )
-  integer :: m, n, a(m,n)
-  character(*) :: title
-end subroutine
-subroutine r8mat_transpose_print ( m, n, a, title )
-  integer :: m, n
-  double precision :: a(m,n)
-  character(*) :: title
-end subroutine
