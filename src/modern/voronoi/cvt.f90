@@ -1,6 +1,6 @@
 !> cvt — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine cvt ( dim_num, n, batch, init, sample, sample_num, it_max, &
@@ -28,7 +28,7 @@ subroutine cvt ( dim_num, n, batch, init, sample, sample_num, it_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -220,7 +220,7 @@ subroutine cvt_energy ( dim_num, n, batch, sample, initialize, sample_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -332,7 +332,7 @@ subroutine cvt_iterate ( dim_num, n, batch, sample, initialize, sample_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -486,7 +486,7 @@ subroutine cvt_sample ( dim_num, n, n_now, sample, initialize, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -652,7 +652,7 @@ subroutine data_read ( file_in_name, dim_num, n, r, success )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -755,7 +755,7 @@ subroutine find_closest ( dim_num, n, sample_num, s, r, nearest )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -821,7 +821,7 @@ function halham_leap_check ( dim_num, leap )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -866,7 +866,7 @@ function halham_n_check ( n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -906,7 +906,7 @@ function halham_dim_num_check ( dim_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -946,7 +946,7 @@ function halham_seed_check ( dim_num, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -991,7 +991,7 @@ function halham_step_check ( step )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1031,7 +1031,7 @@ function halton_base_check ( dim_num, base )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1090,7 +1090,7 @@ subroutine i4_to_halton_sequence ( dim_num, n, step, seed, leap, base, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1226,7 +1226,7 @@ subroutine i4vec_transpose_print ( n, a, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1295,7 +1295,7 @@ function prime ( n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1557,7 +1557,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1627,7 +1627,7 @@ subroutine s_cap ( s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1671,7 +1671,7 @@ function s_eqi ( s1, s2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1775,7 +1775,7 @@ subroutine tuple_next_fast ( m, n, rank, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

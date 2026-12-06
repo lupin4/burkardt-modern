@@ -1,6 +1,6 @@
 !> pyramid_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function pyramid_grid_size ( n )
@@ -36,7 +36,7 @@ function pyramid_grid_size ( n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -80,7 +80,7 @@ subroutine pyramid_unit_grid ( n, ng, pg )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -136,7 +136,7 @@ subroutine pyramid_unit_grid_plot ( n, ng, pg, header )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -288,7 +288,7 @@ subroutine pyramid_unit_vertices ( v1, v2, v3, v4, v5 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -325,7 +325,7 @@ subroutine r8_print ( r, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

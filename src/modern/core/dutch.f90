@@ -1,6 +1,6 @@
 !> dutch — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function angle_deg_2d ( p1, p2, p3 )
@@ -24,7 +24,7 @@ function angle_deg_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -97,7 +97,7 @@ function angle_rad_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -163,7 +163,7 @@ subroutine circle_dia2imp_2d ( x1, y1, x2, y2, r, cx, cy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -233,7 +233,7 @@ subroutine circle_exp2imp_2d ( x1, y1, x2, y2, x3, y3, r, cx, cy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -331,7 +331,7 @@ subroutine circle_imp_contains_point_2d ( r, cx, cy, x, y, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -385,7 +385,7 @@ function cross0_2d ( p0, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -448,7 +448,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -495,7 +495,7 @@ subroutine i4_swap ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -536,7 +536,7 @@ function i4_uniform ( a, b, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -659,7 +659,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -707,7 +707,7 @@ subroutine i4vec_frac ( n, a, k, iafrac )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -842,7 +842,7 @@ subroutine i4vec_heap_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -957,7 +957,7 @@ subroutine i4vec_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1064,7 +1064,7 @@ subroutine i4vec_heap_d_extract ( n, a, val )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1133,7 +1133,7 @@ subroutine i4vec_heap_d_insert ( n, a, val )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1196,7 +1196,7 @@ subroutine i4vec_heap_d_max ( n, a, val_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1238,7 +1238,7 @@ subroutine i4vec_indicator ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1279,7 +1279,7 @@ subroutine i4vec_median ( n, a, median )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1324,7 +1324,7 @@ subroutine i4vec_pop ( n, x, stack1_max, stack1_num, stack1, stack2_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1399,7 +1399,7 @@ subroutine i4vec_push ( n, x, stack1_max, stack1_num, stack1, stack2_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1477,7 +1477,7 @@ subroutine i4vec_sort_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1556,7 +1556,7 @@ subroutine i4vec_split_unsort ( n, a, split, isplit )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1645,7 +1645,7 @@ subroutine ij_next ( i, j, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1706,7 +1706,7 @@ subroutine ij_next_gt ( i, j, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1772,7 +1772,7 @@ subroutine line_exp2imp_2d ( x1, y1, x2, y2, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1831,7 +1831,7 @@ subroutine line_exp_point_dist_2d ( x1, y1, x2, y2, x, y, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1918,7 +1918,7 @@ subroutine line_exp_point_dist_signed_2d ( x1, y1, x2, y2, x, y, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1974,7 +1974,7 @@ subroutine line_seg_contains_point_2d ( x1, y1, x2, y2, x3, y3, u, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2048,7 +2048,7 @@ subroutine line_seg_vec_int_2d ( n, x1, y1, x2, y2, i, j, flag, xint, yint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2125,7 +2125,7 @@ subroutine lines_exp_int_2d ( ival, x, y, x1, y1, x2, y2, x3, y3, x4, y4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2239,7 +2239,7 @@ subroutine lines_imp_int_2d ( a1, b1, c1, a2, b2, c2, ival, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2343,7 +2343,7 @@ subroutine lines_seg_dist_2d ( x1, y1, x2, y2, x3, y3, x4, y4, flag, x5, y5 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2427,7 +2427,7 @@ subroutine lines_seg_int_1d ( x1, x2, x3, x4, flag, x5, x6 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2492,7 +2492,7 @@ subroutine lines_seg_int_2d ( x1, y1, x2, y2, x3, y3, x4, y4, flag, x5, y5 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2589,7 +2589,7 @@ subroutine perm_print ( n, p, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2649,7 +2649,7 @@ subroutine perm_random ( n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2707,7 +2707,7 @@ subroutine points_convex_hull_cubic_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2854,7 +2854,7 @@ subroutine points_convex_hull_nlogh_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3041,7 +3041,7 @@ subroutine points_convex_hull_nlogn_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3198,7 +3198,7 @@ subroutine points_minidisc1_2d ( n, px, py, qx, qy, r, cx, cy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3275,7 +3275,7 @@ subroutine points_minidisc2_2d ( n, px, py, q1x, q1y, q2x, q2y, r, cx, cy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3348,7 +3348,7 @@ subroutine points_minidisc_2d ( n, px, py, r, cx, cy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3443,7 +3443,7 @@ subroutine poly_triangulate_2d ( n, x, y, triang )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3623,7 +3623,7 @@ subroutine poly_reorder_nodes ( nxy, x, y, npoly, poly )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3704,7 +3704,7 @@ subroutine polycon_minkowski_sum_linear ( nu, ux, uy, nv, vx, vy, nw, wx, wy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3864,7 +3864,7 @@ subroutine polycon_minkowski_sum_n2logn2 ( nu, ux, uy, nv, vx, vy, nw, w_xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4048,7 +4048,7 @@ subroutine r8_swap ( x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4108,7 +4108,7 @@ subroutine r82vec_part_quick_a ( n, a, l, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4209,7 +4209,7 @@ subroutine r82vec_sort_quick_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4318,7 +4318,7 @@ subroutine r8mat_solve ( a, n, nrhs, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4414,7 +4414,7 @@ subroutine r8mat2_inverse ( a, b, det )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4478,7 +4478,7 @@ function r8vec_eq ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4527,7 +4527,7 @@ function r8vec_gt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4588,7 +4588,7 @@ function r8vec_lt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4642,7 +4642,7 @@ subroutine r8vec_swap ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4683,7 +4683,7 @@ subroutine r8vec2_compare ( n, a1, a2, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4748,7 +4748,7 @@ subroutine r8vec2_print ( n, a1, a2, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4800,7 +4800,7 @@ subroutine r8vec2_sort_a ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4870,7 +4870,7 @@ function radians_to_degrees ( angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4904,7 +4904,7 @@ subroutine rect_int_2d ( x1, y1, x2, y2, x3, y3, x4, y4, flag, x5, y5, x6, y6 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4975,7 +4975,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5157,7 +5157,7 @@ subroutine triangle_contains_point_2d ( x1, y1, x2, y2, x3, y3, x, y, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5264,7 +5264,7 @@ subroutine triangulate_tricolor ( node_num, triang, color )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5372,7 +5372,7 @@ subroutine triangulate_color_push ( t, node1, color1, node2, color2, color3, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5441,7 +5441,7 @@ subroutine triangulate_color_pop ( t, node1, color1, node2, color2, color3, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5510,7 +5510,7 @@ subroutine triangulate_common_edge ( triang_num, triang, node1, node2, t1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5612,7 +5612,7 @@ subroutine triangulation_boundary_count ( point_num, tri_num, bound_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

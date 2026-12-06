@@ -191,5 +191,10 @@ This repo modernizes the code while preserving correctness. Every modernized rou
 Original code by **John Burkardt** (University of South Carolina)
 https://people.math.sc.edu/Burkardt/f_src/
 
-Original license: **GNU LGPL**
-Modernization: Same license.
+License: **per routine header.** John Burkardt now distributes his libraries under the MIT license.
+Every routine in `src/modern` that matches his current release (by name, or by code for routines he
+renamed) says MIT; 45 that could not be matched keep their GNU LGPL line. `src/original` is the
+untouched reference copy and keeps the licence it was taken under.
+
+`src/modern/sphere/stripack.f90` is Robert Renka's STRIPACK (ACM TOMS Algorithm 772). Renka's routines
+are under the ACM Software License, not Burkardt's; only Burkardt's own additions in it say MIT.

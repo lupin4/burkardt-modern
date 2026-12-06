@@ -1,6 +1,6 @@
 !> polygon_properties — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine angle_half ( p1, p2, p3, p4 )
@@ -26,7 +26,7 @@ subroutine angle_half ( p1, p2, p3, p4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -78,7 +78,7 @@ function angle_rad ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -139,7 +139,7 @@ function between ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -215,7 +215,7 @@ function collinear ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -288,7 +288,7 @@ function diagonal ( im1, ip1, n, prev, next, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -353,7 +353,7 @@ function diagonalie ( im1, ip1, n, next, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -475,7 +475,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -572,7 +572,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -624,7 +624,7 @@ function in_cone ( im1, ip1, n, prev, next, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -708,7 +708,7 @@ function intersect ( xa, ya, xb, yb, xc, yc, xd, yd )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -774,7 +774,7 @@ function intersect_prop ( xa, ya, xb, yb, xc, yc, xd, yd )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -863,7 +863,7 @@ function l4_xor ( l1, l2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -906,7 +906,7 @@ subroutine polygon_angles ( n, v, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -972,7 +972,7 @@ subroutine polygon_area ( n, v, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1036,7 +1036,7 @@ subroutine polygon_area_2 ( n, v, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1121,7 +1121,7 @@ subroutine polygon_centroid ( n, v, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1200,7 +1200,7 @@ subroutine polygon_centroid_2 ( n, v, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1268,7 +1268,7 @@ subroutine polygon_contains_point ( n, v, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1343,7 +1343,7 @@ subroutine polygon_contains_point_2 ( n, v, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1410,7 +1410,7 @@ subroutine polygon_contains_point_3 ( n, v, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1488,7 +1488,7 @@ subroutine polygon_diameter ( n, v, diameter )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1545,7 +1545,7 @@ subroutine polygon_expand ( n, v, h, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1619,7 +1619,7 @@ subroutine polygon_inrad_data ( n, radin, area, radout, side )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1689,7 +1689,7 @@ subroutine polygon_integral_1 ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1765,7 +1765,7 @@ subroutine polygon_integral_x ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1845,7 +1845,7 @@ subroutine polygon_integral_xx ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1927,7 +1927,7 @@ subroutine polygon_integral_xy ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2009,7 +2009,7 @@ subroutine polygon_integral_y ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2090,7 +2090,7 @@ subroutine polygon_integral_yy ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2169,7 +2169,7 @@ function polygon_is_convex ( n, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2334,7 +2334,7 @@ subroutine polygon_lattice_area ( i, b, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2376,7 +2376,7 @@ subroutine polygon_outrad_data ( n, radout, area, radin, side )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2440,7 +2440,7 @@ subroutine polygon_perimeter ( n, v, perimeter )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2487,7 +2487,7 @@ subroutine polygon_perimeter_quad ( n, v, hmax, f, value )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2560,7 +2560,7 @@ subroutine polygon_point_dist ( n, v, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2618,7 +2618,7 @@ subroutine polygon_point_near ( n, v, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2684,7 +2684,7 @@ subroutine polygon_sample ( nv, v, n, seed, s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2793,7 +2793,7 @@ subroutine polygon_side_data ( n, side, area, radin, radout )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2859,7 +2859,7 @@ subroutine polygon_triangulate ( n, x, y, triangles )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3032,7 +3032,7 @@ function r8_degrees ( radians )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3088,7 +3088,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3167,7 +3167,7 @@ subroutine r8mat_solve ( n, rhs_num, a, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3270,7 +3270,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3357,7 +3357,7 @@ subroutine segment_point_dist ( p1, p2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3429,7 +3429,7 @@ subroutine segment_point_near ( p1, p2, p, pn, dist, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3496,7 +3496,7 @@ function triangle_area ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3549,7 +3549,7 @@ subroutine triangle_barycentric ( t, p, xsi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3623,7 +3623,7 @@ subroutine triangle_contains_point_1 ( t, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

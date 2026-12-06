@@ -1,6 +1,6 @@
 !> circle_segment — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine circle_segment_angle_from_chord ( r, c, p1, p2, theta )
@@ -21,7 +21,7 @@ subroutine circle_segment_angle_from_chord ( r, c, p1, p2, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -93,7 +93,7 @@ subroutine circle_segment_angle_from_chord_angles ( omega1, omega2, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -143,7 +143,7 @@ subroutine circle_segment_angle_from_height ( r, h, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -212,7 +212,7 @@ subroutine circle_segment_area_from_angle ( r, theta, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -258,7 +258,7 @@ subroutine circle_segment_area_from_chord ( r, c, p1, p2, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -311,7 +311,7 @@ subroutine circle_segment_area_from_height ( r, h, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -380,7 +380,7 @@ subroutine circle_segment_area_from_sample ( r, c, p1, p2, n, seed, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -516,7 +516,7 @@ subroutine circle_segment_cdf ( r, h, h2, cdf )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -582,7 +582,7 @@ subroutine circle_segment_centroid_from_chord ( r, c, p1, p2, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -666,7 +666,7 @@ subroutine circle_segment_centroid_from_height ( r, h, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -720,7 +720,7 @@ subroutine circle_segment_centroid_from_sample ( r, c, p1, p2, n, seed, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -788,7 +788,7 @@ subroutine circle_segment_contains_point ( r, c, omega1, omega2, xy, value )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -909,7 +909,7 @@ subroutine circle_segment_height_from_angle ( r, angle, h )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -995,7 +995,7 @@ subroutine circle_segment_height_from_area ( r, area, h )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1111,7 +1111,7 @@ subroutine circle_segment_height_from_chord ( r, c, p1, p2, h )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1165,7 +1165,7 @@ subroutine circle_segment_rotation_from_chord ( r, c, p1, p2, alpha )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1251,7 +1251,7 @@ subroutine circle_segment_sample_from_chord ( r, c, p1, p2, n, seed, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1339,7 +1339,7 @@ subroutine circle_segment_sample_from_height ( r, h, n, seed, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1435,7 +1435,7 @@ subroutine circle_segment_width_from_height ( r, h, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1493,7 +1493,7 @@ subroutine filename_inc ( filename )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1580,7 +1580,7 @@ subroutine gauss ( n, alpha, beta, x, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1663,7 +1663,7 @@ subroutine jacobi_eigenvalue ( n, a, it_max, v, d, it_num, rot_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1905,7 +1905,7 @@ subroutine r_jacobi ( n, a, b, alpha, beta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2015,7 +2015,7 @@ function r8_acos ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2060,7 +2060,7 @@ function r8_asin ( s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2112,7 +2112,7 @@ function r8_atan ( y, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2206,7 +2206,7 @@ function r8_epsilon ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2245,7 +2245,7 @@ function r8_gamma ( x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2492,7 +2492,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2571,7 +2571,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2656,7 +2656,7 @@ subroutine r8vec_linspace ( n, a, b, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2710,7 +2710,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2799,7 +2799,7 @@ subroutine tridisolve ( n, a, b, c, d, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

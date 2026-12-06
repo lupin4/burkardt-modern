@@ -1,6 +1,6 @@
 !> bezier_surface — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine bezier_patch_evaluate ( node_num, node_xyz, rectangle_num, &
@@ -23,7 +23,7 @@ subroutine bezier_patch_evaluate ( node_num, node_xyz, rectangle_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -182,7 +182,7 @@ subroutine bezier_surface_neighbors ( rectangle_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -314,7 +314,7 @@ subroutine bezier_surface_node_print ( node_num, node_xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -350,7 +350,7 @@ subroutine bezier_surface_node_read ( node_file_name, node_num, node_xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -393,7 +393,7 @@ subroutine bezier_surface_node_size ( node_file_name, node_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -425,7 +425,7 @@ subroutine bezier_surface_node_write ( node_file_name, node_num, node_xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -464,7 +464,7 @@ subroutine bezier_surface_rectangle_print ( rectangle_num, rectangle_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -501,7 +501,7 @@ subroutine bezier_surface_rectangle_read ( rectangle_file_name, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -546,7 +546,7 @@ subroutine bezier_surface_rectangle_size ( rectangle_file_name, rectangle_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -580,7 +580,7 @@ subroutine bezier_surface_rectangle_write ( rectangle_file_name, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -641,7 +641,7 @@ subroutine i4row_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -777,7 +777,7 @@ subroutine i4row_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -864,7 +864,7 @@ subroutine i4row_swap ( m, n, a, i1, i2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -933,7 +933,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

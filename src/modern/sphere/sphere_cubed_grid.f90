@@ -1,6 +1,6 @@
 !> sphere_cubed_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine sphere_cubed_grid_ijk_to_xyz ( n, i, j, k, xyz )
@@ -11,7 +11,7 @@ subroutine sphere_cubed_grid_ijk_to_xyz ( n, i, j, k, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -86,7 +86,7 @@ subroutine sphere_cubed_grid_line_count ( n, line_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -143,7 +143,7 @@ subroutine sphere_cubed_grid_lines ( n, line_num, line_data )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -499,7 +499,7 @@ subroutine sphere_cubed_grid_lines_display ( line_num, line_data, prefix )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -608,7 +608,7 @@ subroutine sphere_cubed_grid_point_count ( n, ns )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -655,7 +655,7 @@ subroutine sphere_cubed_grid_points ( n, ns, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -717,7 +717,7 @@ subroutine sphere_cubed_grid_points_display ( ng, xg, prefix )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -805,7 +805,7 @@ subroutine sphere_cubed_grid_points_face ( n, i1, j1, k1, i2, j2, k2, ns, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

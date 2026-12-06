@@ -1,6 +1,6 @@
 !> triangulation — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine alpha_measure ( n, z, element_order, element_num, element_node, &
@@ -26,7 +26,7 @@ subroutine alpha_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -195,7 +195,7 @@ function angle_rad_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -264,7 +264,7 @@ subroutine area_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -403,7 +403,7 @@ subroutine bandwidth ( element_order, element_num, element_node, ml, mu, m )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -482,7 +482,7 @@ subroutine delaunay_swap_test ( xy, swap )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -575,7 +575,7 @@ function diaedg ( x0, y0, x1, y1, x2, y2, x3, y3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -711,7 +711,7 @@ subroutine element_order3_physical_to_reference ( t, n, phy, ref )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -791,7 +791,7 @@ subroutine element_order3_reference_to_physical ( t, n, ref, phy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -865,7 +865,7 @@ subroutine element_order6_physical_to_reference ( t, n, phy, ref )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1019,7 +1019,7 @@ subroutine element_order6_reference_to_physical ( t, n, ref, phy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1121,7 +1121,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1172,7 +1172,7 @@ function i4_sign ( x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1208,7 +1208,7 @@ subroutine i4_swap ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1289,7 +1289,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1356,7 +1356,7 @@ subroutine i4col_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1451,7 +1451,7 @@ subroutine i4col_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1538,7 +1538,7 @@ subroutine i4col_sorted_unique_count ( m, n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1611,7 +1611,7 @@ subroutine i4col_swap ( m, n, a, i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1686,7 +1686,7 @@ subroutine i4vec_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1785,7 +1785,7 @@ subroutine i4vec_indicator ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1825,7 +1825,7 @@ subroutine i4vec_min ( n, a, amin )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1861,7 +1861,7 @@ subroutine i4vec_sort_heap_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1931,7 +1931,7 @@ subroutine i4vec_sorted_unique ( n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1985,7 +1985,7 @@ subroutine i4vec2_compare ( n, a1, a2, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2055,7 +2055,7 @@ subroutine i4vec2_sort_a ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2145,7 +2145,7 @@ subroutine i4vec2_sorted_unique ( n, a1, a2, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2209,7 +2209,7 @@ function lrline ( xu, yu, xv1, yv1, xv2, yv2, dv )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2292,7 +2292,7 @@ subroutine lvec_print ( n, a, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2344,7 +2344,7 @@ subroutine mesh_base_one ( node_num, element_order, element_num, element_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2422,7 +2422,7 @@ subroutine mesh_base_zero ( node_num, element_order, element_num, element_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2520,7 +2520,7 @@ subroutine node_merge ( dim_num, node_num, node_xy, tolerance, node_rep )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2658,7 +2658,7 @@ subroutine ns_adj_col_set ( node_num, element_num, variable_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2983,7 +2983,7 @@ subroutine ns_adj_count ( node_num, element_num, variable_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3130,7 +3130,7 @@ subroutine ns_adj_insert ( v1, v2, variable_num, adj_num, adj_col_free, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3194,7 +3194,7 @@ subroutine ns_adj_row_set ( node_num, element_num, variable_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3603,7 +3603,7 @@ subroutine perm_check2 ( n, p, base, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3676,7 +3676,7 @@ subroutine perm_inverse ( n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3808,7 +3808,7 @@ subroutine points_delaunay_naive_2d ( node_num, node_xy, maxtri, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3925,7 +3925,7 @@ subroutine points_hull_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4108,7 +4108,7 @@ subroutine points_point_near_naive_nd ( dim_num, nset, pset, p, i_min, d_min )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4207,7 +4207,7 @@ subroutine q_measure ( n, z, element_order, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4348,7 +4348,7 @@ subroutine quad_convex_random ( seed, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4419,7 +4419,7 @@ function r8_acos ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4479,7 +4479,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4580,7 +4580,7 @@ subroutine r82vec_permute ( n, p, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4704,7 +4704,7 @@ subroutine r82vec_sort_heap_index_a ( n, a, indx )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4818,7 +4818,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4920,7 +4920,7 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4997,6 +4997,7 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
   tol = 100.0D+00 * epsilon ( tol )
 
   ierr = 0
+  element_num = 0
 !
 !  Sort the vertices by increasing (x,y).
 !
@@ -5028,15 +5029,8 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
     end do
 
     if ( k == 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a,i8)' ) '  Fails for point number I = ', i
-      write ( *, '(a,i8)' ) '  M = ', m
-      write ( *, '(a,i8)' ) '  M1 = ', m1
-      write ( *, '(a,2g14.6)' ) '  NODE_XY(M)  = ', node_xy(1:dim_num,m)
-      write ( *, '(a,2g14.6)' ) '  NODE_XY(M1) = ', node_xy(1:dim_num,m1)
       ierr = 224
-      stop
+      return
     end if
 
   end do
@@ -5051,10 +5045,8 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
   do
 
     if ( node_num < j ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
       ierr = 225
-      stop
+      return
     end if
 
     m = j
@@ -5196,10 +5188,8 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
 
       if ( node_num < top ) then
         ierr = 8
-        write ( *, '(a)' ) ' '
-        write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-        write ( *, '(a)' ) '  Stack overflow.'
-        stop
+        element_num = 0
+        return
       end if
 
       stack(top) = element_num
@@ -5221,10 +5211,8 @@ subroutine r8tris2 ( node_num, node_xy, element_num, element_node, &
       element_node, element_neighbor, stack, ierr )
 
     if ( ierr /= 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a)' ) '  Error return from SWAPEC.'
-      stop
+      element_num = 0
+      return
     end if
 
   end do
@@ -5256,7 +5244,7 @@ subroutine r8vec_bracket ( n, x, xval, left, right )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5320,7 +5308,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5416,7 +5404,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5605,7 +5593,7 @@ subroutine swapec ( i, top, btri, bedg, node_num, node_xy, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5873,7 +5861,7 @@ subroutine triangle_angles_2d ( t, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5942,7 +5930,7 @@ subroutine triangle_area_2d ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5996,7 +5984,7 @@ subroutine triangle_circumcenter_2d ( t, center )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6057,7 +6045,7 @@ subroutine triangle_reference_sample ( n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6121,7 +6109,7 @@ subroutine triangle_sample ( t, n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6203,7 +6191,7 @@ function triangulation_area ( node_num, node_xy, element_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6266,7 +6254,7 @@ subroutine triangulation_areas ( node_num, node_xy, element_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6395,7 +6383,7 @@ subroutine triangulation_delaunay_discrepancy_compute ( node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6695,7 +6683,7 @@ subroutine triangulation_neighbor_elements ( element_order, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6833,7 +6821,7 @@ subroutine triangulation_node_order ( element_order, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6979,7 +6967,7 @@ subroutine triangulation_order3_adj_count ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7180,7 +7168,7 @@ subroutine triangulation_order3_adj_set ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7405,7 +7393,7 @@ subroutine triangulation_order3_adj_set2 ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7544,7 +7532,7 @@ subroutine triangulation_order3_adjacency ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7614,7 +7602,7 @@ subroutine triangulation_order3_boundary_edge_count ( element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7724,7 +7712,7 @@ subroutine triangulation_order3_boundary_edge_count_euler ( node_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7785,7 +7773,7 @@ subroutine triangulation_order3_boundary_node ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7881,7 +7869,7 @@ subroutine triangulation_order3_check ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8041,7 +8029,7 @@ subroutine triangulation_order3_edge_check ( element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8180,7 +8168,7 @@ subroutine triangulation_order3_example1 ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8278,7 +8266,7 @@ subroutine triangulation_order3_example1_size ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8339,7 +8327,7 @@ subroutine triangulation_order3_example2 ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8498,7 +8486,7 @@ subroutine triangulation_order3_example2_size ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8553,7 +8541,7 @@ subroutine triangulation_order3_neighbor ( element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8683,7 +8671,7 @@ subroutine triangulation_order3_neighbor_nodes ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8785,7 +8773,7 @@ subroutine triangulation_order3_neighbor_nodes_print ( node_num, nabes_first, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -8851,7 +8839,7 @@ subroutine triangulation_order3_plot ( file_name, node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9256,7 +9244,7 @@ subroutine triangulation_order3_print ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9439,7 +9427,7 @@ subroutine triangulation_order3_quad ( node_num, node_xy, element_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9550,7 +9538,7 @@ subroutine triangulation_order3_refine_compute ( node_num1, element_num1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9720,7 +9708,7 @@ subroutine triangulation_order3_refine_size ( node_num1, element_num1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9853,7 +9841,7 @@ subroutine triangulation_order3_sample ( node_num, node_xy, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -9974,7 +9962,7 @@ subroutine triangulation_order4_plot ( file_name, node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -10483,7 +10471,7 @@ subroutine triangulation_order6_adj_count ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -10767,7 +10755,7 @@ subroutine triangulation_order6_adj_set ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -10995,7 +10983,7 @@ subroutine triangulation_order6_boundary_edge_count ( element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11090,7 +11078,7 @@ subroutine triangulation_order6_boundary_edge_count_euler ( node_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11151,7 +11139,7 @@ subroutine triangulation_order6_boundary_node ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11255,7 +11243,7 @@ subroutine triangulation_order6_example1 ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11388,7 +11376,7 @@ subroutine triangulation_order6_example1_size ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11449,7 +11437,7 @@ subroutine triangulation_order6_example2 ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11563,7 +11551,7 @@ subroutine triangulation_order6_example2_size ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11620,7 +11608,7 @@ subroutine triangulation_order6_neighbor ( element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -11705,7 +11693,7 @@ subroutine triangulation_order6_plot ( file_name, node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12136,7 +12124,7 @@ subroutine triangulation_order6_print ( node_num, element_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12320,7 +12308,7 @@ subroutine triangulation_order6_refine_compute ( node_num1, element_num1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12580,7 +12568,7 @@ subroutine triangulation_order6_refine_size ( node_num1, element_num1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12725,7 +12713,7 @@ subroutine triangulation_order6_to_order3 ( element_num1, element_node1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12842,7 +12830,7 @@ subroutine triangulation_order6_vertex_count ( node_num, element_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -12928,7 +12916,7 @@ subroutine triangulation_search_delaunay ( node_num, node_xy, element_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -13127,7 +13115,7 @@ subroutine triangulation_search_naive ( node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -13241,7 +13229,7 @@ subroutine vbedg ( x, y, node_num, node_xy, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -13433,7 +13421,7 @@ subroutine voronoi_polygon_area ( node, neighbor_num, neighbor_index, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -13583,7 +13571,7 @@ subroutine voronoi_polygon_centroid ( node, neighbor_num, neighbor_index, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -13731,7 +13719,7 @@ subroutine voronoi_polygon_vertices ( node, neighbor_num, neighbor_index, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

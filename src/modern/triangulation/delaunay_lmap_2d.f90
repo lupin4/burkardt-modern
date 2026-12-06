@@ -1,6 +1,6 @@
 !> delaunay_lmap_2d — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function diaedg_lmap ( x0, y0, x1, y1, x2, y2, x3, y3, matrix )
@@ -140,7 +140,7 @@ subroutine dtris2_lmap ( point_num, point_xy, matrix, tri_num, tri_vert, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -486,7 +486,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -557,7 +557,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -606,7 +606,7 @@ subroutine i4vec_indicator ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -660,7 +660,7 @@ subroutine i4vec_sort_heap_index_a ( n, a, indx )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -764,7 +764,7 @@ function lrline ( xu, yu, xv1, yv1, xv2, yv2, dv )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -847,7 +847,7 @@ subroutine perm_inv ( n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -957,7 +957,7 @@ subroutine r82vec_permute ( n, a, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1067,7 +1067,7 @@ subroutine r82vec_sort_heap_index_a ( n, a, indx )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1192,7 +1192,7 @@ function s_index_last ( s, sub )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1269,7 +1269,7 @@ subroutine swapec_lmap ( i, matrix, top, btri, bedg, point_num, point_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1565,7 +1565,7 @@ subroutine triangulation_plot_eps ( file_name, node_num, node_x, node_y, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1921,7 +1921,7 @@ subroutine vbedg ( x, y, point_num, point_xy, tri_num, tri_vert, tri_nabe, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

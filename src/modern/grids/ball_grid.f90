@@ -1,6 +1,6 @@
 !> ball_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine ball_grid ( n, r, c, ng, bg )
@@ -18,7 +18,7 @@ subroutine ball_grid ( n, r, c, ng, bg )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -151,7 +151,7 @@ subroutine ball_grid_count ( n, r, c, ng )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

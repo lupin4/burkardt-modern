@@ -1,6 +1,6 @@
 !> polygon_triangulate — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function angle_degree ( x1, y1, x2, y2, x3, y3 )
@@ -20,7 +20,7 @@ function angle_degree ( x1, y1, x2, y2, x3, y3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -91,7 +91,7 @@ function between ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -167,7 +167,7 @@ function collinear ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -239,7 +239,7 @@ function diagonal ( im1, ip1, n, prev_node, next_node, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -305,7 +305,7 @@ function diagonalie ( im1, ip1, n, next_node, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -399,7 +399,7 @@ function in_cone ( im1, ip1, n, prev_node, next_node, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -489,7 +489,7 @@ function intersect ( xa, ya, xb, yb, xc, yc, xd, yd )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -555,7 +555,7 @@ function intersect_prop ( xa, ya, xb, yb, xc, yc, xd, yd )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -644,7 +644,7 @@ function l4_xor ( l1, l2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -688,7 +688,7 @@ function polygon_area ( n, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -751,7 +751,7 @@ subroutine polygon_triangulate ( n, x, y, triangles )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -951,7 +951,7 @@ function triangle_area ( xa, ya, xb, yb, xc, yc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

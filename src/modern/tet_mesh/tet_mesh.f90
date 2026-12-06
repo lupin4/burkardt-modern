@@ -1,6 +1,6 @@
 !> tet_mesh — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function i4_uniform_ab ( a, b, seed )
@@ -18,7 +18,7 @@ function i4_uniform_ab ( a, b, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -132,7 +132,7 @@ subroutine i4col_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -241,7 +241,7 @@ subroutine i4col_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -324,7 +324,7 @@ subroutine i4col_sort2_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -427,7 +427,7 @@ subroutine i4col_sorted_unique_count ( m, n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -500,7 +500,7 @@ subroutine i4col_swap ( m, n, a, j1, j2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -567,7 +567,7 @@ subroutine i4i4_sort_a ( i1, i2, j1, j2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -619,7 +619,7 @@ subroutine i4i4i4_sort_a ( i1, i2, i3, j1, j2, j3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -679,7 +679,7 @@ subroutine mesh_base_one ( node_num, element_order, element_num, element_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -773,7 +773,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -856,7 +856,7 @@ function r8mat_det_4d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -904,7 +904,7 @@ subroutine r8mat_solve ( n, rhs_num, a, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1007,7 +1007,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1096,7 +1096,7 @@ subroutine r8vec_cross_3d ( v1, v2, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1141,7 +1141,7 @@ function r8vec_norm ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1177,7 +1177,7 @@ subroutine r8vec_mean ( n, a, mean )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1219,7 +1219,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1303,7 +1303,7 @@ subroutine r8vec_variance ( n, a, variance )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1361,7 +1361,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1601,7 +1601,7 @@ subroutine tet_mesh_neighbor_tets ( tet_order, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1738,7 +1738,7 @@ subroutine tet_mesh_node_order ( tet_order, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1813,7 +1813,7 @@ subroutine tet_mesh_order4_adj_count ( node_num, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1946,7 +1946,7 @@ subroutine tet_mesh_order4_adj_set ( node_num, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2073,7 +2073,7 @@ subroutine tet_mesh_order4_boundary_face_count ( tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2159,7 +2159,7 @@ subroutine tet_mesh_order4_edge_count ( tet_num, tet_node, edge_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2233,7 +2233,7 @@ subroutine tet_mesh_order4_example_set ( node_num, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2484,7 +2484,7 @@ subroutine tet_mesh_order4_example_size ( node_num, tet_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2557,7 +2557,7 @@ subroutine tet_mesh_order4_refine_compute ( node_num1, tet_num1, node_xyz1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2769,7 +2769,7 @@ subroutine tet_mesh_order4_refine_size ( node_num1, tet_num1, tet_node1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2939,7 +2939,7 @@ subroutine tet_mesh_order4_to_order10_compute ( tet_num, tet_node1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3096,7 +3096,7 @@ subroutine tet_mesh_order4_to_order10_size ( tet_num, tet_node1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3245,7 +3245,7 @@ subroutine tet_mesh_order10_adj_count ( node_num, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3371,7 +3371,7 @@ subroutine tet_mesh_order10_adj_set ( node_num, tet_num, tet_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3473,7 +3473,7 @@ subroutine tet_mesh_order10_example_set ( node_num, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3550,7 +3550,7 @@ subroutine tet_mesh_order10_example_size ( node_num, tet_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3603,7 +3603,7 @@ subroutine tet_mesh_order10_to_order4_compute ( tet_num1, tet_node1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3708,7 +3708,7 @@ subroutine tet_mesh_order10_to_order4_size ( node_num1, tet_num1, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3786,7 +3786,7 @@ subroutine tet_mesh_quad ( node_num, node_xyz, tet_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3887,7 +3887,7 @@ subroutine tet_mesh_quality1 ( node_num, node_xyz, tet_order, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3955,7 +3955,7 @@ subroutine tet_mesh_quality2 ( node_num, node_xyz, tet_order, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4023,7 +4023,7 @@ subroutine tet_mesh_quality3 ( node_num, node_xyz, tet_order, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4091,7 +4091,7 @@ subroutine tet_mesh_quality4 ( node_num, node_xyz, tet_order, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4158,7 +4158,7 @@ subroutine tet_mesh_quality5 ( node_num, node_xyz, tet_order, tet_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4248,7 +4248,7 @@ subroutine tet_mesh_search_delaunay ( node_num, node_xyz, tet_order, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4412,7 +4412,7 @@ subroutine tet_mesh_search_naive ( node_num, node_xyz, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -4498,7 +4498,7 @@ subroutine tetrahedron_barycentric ( tetra, p, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4584,7 +4584,7 @@ subroutine tetrahedron_circumsphere_3d ( tet_xyz, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4661,7 +4661,7 @@ subroutine tetrahedron_edge_length_3d ( tet_xyz, edge_length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4718,7 +4718,7 @@ subroutine tetrahedron_insphere_3d ( tet_xyz, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4835,7 +4835,7 @@ subroutine tetrahedron_order4_physical_to_reference ( tet_xyz, n, phy, ref )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4936,7 +4936,7 @@ subroutine tetrahedron_order4_reference_to_physical ( tet_xyz, n, ref, phy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4992,7 +4992,7 @@ subroutine tetrahedron_quality1_3d ( tet_xyz, quality )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5046,7 +5046,7 @@ subroutine tetrahedron_quality2_3d ( tet_xyz, quality2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5111,7 +5111,7 @@ subroutine tetrahedron_quality3_3d ( tet_xyz, quality3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5207,7 +5207,7 @@ subroutine tetrahedron_quality4_3d ( tet_xyz, quality4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5354,7 +5354,7 @@ subroutine tetrahedron_reference_sample ( n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5442,7 +5442,7 @@ subroutine tetrahedron_sample ( tet_xyz, n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5546,7 +5546,7 @@ subroutine tetrahedron_volume ( tet_xyz, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

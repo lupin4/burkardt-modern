@@ -1,6 +1,6 @@
 !> quad_mesh_rcm — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function adj_bandwidth ( node_num, adj_num, adj_row, adj )
@@ -11,7 +11,7 @@ function adj_bandwidth ( node_num, adj_num, adj_row, adj )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -91,7 +91,7 @@ function adj_perm_bandwidth ( node_num, adj_num, adj_row, adj, perm, perm_inv )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -214,7 +214,7 @@ subroutine adj_set_q4_mesh ( node_num, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -412,7 +412,7 @@ subroutine adj_size_q4_mesh ( node_num, element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -575,7 +575,7 @@ subroutine bandwidth ( element_order, element_num, element_node, ml, mu, m )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -649,7 +649,7 @@ subroutine degree ( root, adj_num, adj_row, adj, mask, deg, iccsze, ls, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -797,7 +797,7 @@ subroutine genrcm ( node_num, adj_num, adj_row, adj, perm )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -913,7 +913,7 @@ subroutine i4col_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1008,7 +1008,7 @@ subroutine i4col_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1109,7 +1109,7 @@ subroutine i4col_swap ( m, n, a, i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1184,7 +1184,7 @@ subroutine i4vec_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1294,7 +1294,7 @@ subroutine i4vec_reverse ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1331,7 +1331,7 @@ subroutine i4vec_sort_heap_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1417,7 +1417,7 @@ subroutine level_set ( root, adj_num, adj_row, adj, mask, level_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1577,7 +1577,7 @@ subroutine neighbor_elements_q4_mesh ( element_num, element_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1725,7 +1725,7 @@ subroutine perm_check ( n, p, base, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1790,7 +1790,7 @@ subroutine perm_inverse3 ( n, perm, perm_inv )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1855,7 +1855,7 @@ subroutine r8col_permute ( m, n, p, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1976,7 +1976,7 @@ subroutine rcm ( root, adj_num, adj_row, adj, mask, perm, iccsze, node_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2176,7 +2176,7 @@ subroutine root_find ( root, adj_num, adj_row, adj, mask, level_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2351,7 +2351,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

@@ -1,6 +1,6 @@
 !> polygon_integrals — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine moment ( n, x, y, p, q, nu_pq )
@@ -15,7 +15,7 @@ subroutine moment ( n, x, y, p, q, nu_pq )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -114,7 +114,7 @@ subroutine moment_central ( n, x, y, p, q, mu_pq )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -189,7 +189,7 @@ subroutine moment_normalized ( n, x, y, p, q, alpha_pq )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -252,7 +252,7 @@ function r8_choose ( n, k )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -323,7 +323,7 @@ function r8_mop ( i )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

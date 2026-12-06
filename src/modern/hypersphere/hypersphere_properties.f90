@@ -1,6 +1,6 @@
 !> hypersphere_properties — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine cartesian_to_hypersphere ( m, n, c, x, r, theta )
@@ -16,7 +16,7 @@ subroutine cartesian_to_hypersphere ( m, n, c, x, r, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -136,7 +136,7 @@ function hypersphere_01_area ( m )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -212,7 +212,7 @@ subroutine hypersphere_01_area_values ( n_data, n, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -326,7 +326,7 @@ subroutine hypersphere_01_interior_uniform ( m, n, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -414,7 +414,7 @@ subroutine hypersphere_01_surface_uniform ( m, n, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -515,7 +515,7 @@ function hypersphere_01_volume ( m )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -595,7 +595,7 @@ subroutine hypersphere_01_volume_values ( n_data, n, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -706,7 +706,7 @@ function hypersphere_area ( m, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -742,7 +742,7 @@ subroutine hypersphere_stereograph ( m, n, x, x2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -787,7 +787,7 @@ subroutine hypersphere_stereograph_inverse ( m, n, x2, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -840,7 +840,7 @@ subroutine hypersphere_surface_uniform ( m, n, r, c, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -920,7 +920,7 @@ subroutine hypersphere_to_cartesian ( m, n, c, r, theta, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1012,7 +1012,7 @@ function hypersphere_volume ( m, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1071,7 +1071,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1160,7 +1160,7 @@ function r8mat_norm_fro_affine ( m, n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1218,7 +1218,7 @@ subroutine r8mat_normal_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1290,7 +1290,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1380,7 +1380,7 @@ subroutine r8vec_normal_01 ( n, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1498,7 +1498,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1590,7 +1590,7 @@ subroutine sphere_stereograph ( m, n, p, q )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1660,7 +1660,7 @@ subroutine sphere_stereograph_inverse ( m, n, q, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

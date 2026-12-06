@@ -1,6 +1,6 @@
 !> polygon_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine polygon_grid_count ( n, nv, ng )
@@ -11,7 +11,7 @@ subroutine polygon_grid_count ( n, nv, ng )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -47,7 +47,7 @@ subroutine polygon_grid_display ( n, nv, v, ng, xg, prefix )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -164,7 +164,7 @@ subroutine polygon_grid_points ( n, nv, v, ng, xg )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

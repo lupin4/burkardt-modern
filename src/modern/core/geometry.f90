@@ -1,6 +1,6 @@
 !> geometry — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine angle_box_2d ( dist, p1, p2, p3, p4, p5 )
@@ -52,7 +52,7 @@ subroutine angle_box_2d ( dist, p1, p2, p3, p4, p5 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -241,7 +241,7 @@ subroutine angle_contains_point_2d ( p1, p2, p3, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -298,7 +298,7 @@ function angle_deg_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -373,7 +373,7 @@ subroutine angle_half_2d ( p1, p2, p3, p4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -425,7 +425,7 @@ function angle_rad_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -487,7 +487,7 @@ function angle_rad_3d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -555,7 +555,7 @@ function angle_rad_nd ( dim_num, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -641,7 +641,7 @@ subroutine angle_turn_2d ( p1, p2, p3, turn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -698,7 +698,7 @@ subroutine annulus_area_2d ( r1, r2, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -792,7 +792,7 @@ subroutine annulus_sector_centroid_2d ( pc, r1, r2, theta1, theta2, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -852,7 +852,7 @@ subroutine ball01_sample_2d ( seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -897,7 +897,7 @@ subroutine ball01_sample_3d ( seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -976,7 +976,7 @@ subroutine ball01_sample_nd ( dim_num, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1042,7 +1042,7 @@ function ball01_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1084,7 +1084,7 @@ subroutine basis_map_3d ( u, v, a, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1153,7 +1153,7 @@ function box_contains_point_2d ( p1, p2, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1206,7 +1206,7 @@ function box_contains_point_nd ( dim_num, p1, p2, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1268,7 +1268,7 @@ function box_contains_segment_nd ( dim_num, p1, p2, pa, pb  )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1334,7 +1334,7 @@ subroutine box_ray_int_2d ( p1, p2, pa, pb, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1424,7 +1424,7 @@ subroutine box_segment_clip_2d ( p1, p2, pa, pb, ival )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1571,7 +1571,7 @@ function box01_contains_point_2d ( p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1612,7 +1612,7 @@ function box01_contains_point_nd ( dim_num, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1665,7 +1665,7 @@ subroutine circle_arc_point_near_2d ( r, pc, theta1, theta2, p, pn, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1758,7 +1758,7 @@ subroutine circle_area_2d ( r, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1801,7 +1801,7 @@ subroutine circle_dia2imp_2d ( p1, p2, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1848,7 +1848,7 @@ subroutine circle_exp_contains_point_2d ( p1, p2, p3, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2029,7 +2029,7 @@ subroutine circle_exp2imp_2d ( p1, p2, p3, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2149,7 +2149,7 @@ subroutine circle_imp_contains_point_2d ( r, pc, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2210,7 +2210,7 @@ subroutine circle_imp_line_exp_dist_2d ( r, pc, p1, p2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2270,7 +2270,7 @@ subroutine circle_imp_line_par_int_2d ( r, pc, x0, y0, f, g, int_num, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2359,7 +2359,7 @@ subroutine circle_imp_point_dist_2d ( r, pc, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2411,7 +2411,7 @@ subroutine circle_imp_point_dist_signed_2d ( r, pc, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2469,7 +2469,7 @@ subroutine circle_imp_point_near_2d ( r, pc, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2532,7 +2532,7 @@ subroutine circle_imp_points_2d ( r, pc, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2594,7 +2594,7 @@ subroutine circle_imp_points_3d ( r, pc, nc, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2675,7 +2675,7 @@ subroutine circle_imp_points_arc_2d ( r, pc, theta1, theta2, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2749,7 +2749,7 @@ subroutine circle_imp_print_2d ( r, pc, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2804,7 +2804,7 @@ subroutine circle_imp_print_3d ( r, pc, nc, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2859,7 +2859,7 @@ subroutine circle_imp2exp_2d ( r, pc, p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2949,7 +2949,7 @@ subroutine circle_llr2imp_2d ( p1, p2, q1, q2, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3046,7 +3046,7 @@ subroutine circle_lune_angle_by_height_2d ( r, h, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3089,7 +3089,7 @@ subroutine circle_lune_area_by_angle_2d ( r, pc, theta1, theta2, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3149,7 +3149,7 @@ subroutine circle_lune_area_by_height_2d ( r, h )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3194,7 +3194,7 @@ subroutine circle_lune_centroid_2d ( r, pc, theta1, theta2, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3265,7 +3265,7 @@ subroutine circle_lune_height_by_angle_2d ( r, angle, height )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3328,7 +3328,7 @@ subroutine circle_pppr2imp_3d ( p1, p2, p3, r, pc, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3442,7 +3442,7 @@ subroutine circle_ppr2imp_2d ( p1, p2, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3525,7 +3525,7 @@ subroutine circle_sector_area_2d ( r, pc, theta1, theta2, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3580,7 +3580,7 @@ subroutine circle_sector_centroid_2d ( r, pc, theta1, theta2, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3656,7 +3656,7 @@ subroutine circle_sector_contains_point_2d ( r, pc, theta1, theta2, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3738,7 +3738,7 @@ subroutine circle_sector_print_2d ( r, pc, theta1, theta2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3791,7 +3791,7 @@ subroutine circle_triangle_area_2d ( r, pc, theta1, theta2, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3840,7 +3840,7 @@ subroutine circle_triple_angles_2d ( r1, r2, r3, angle1, angle2, angle3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -3906,7 +3906,7 @@ subroutine circles_intersect_points_2d ( r1, pc1, r2, pc2, int_num, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4029,7 +4029,7 @@ subroutine combin2 ( n, k, icnk )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4093,7 +4093,7 @@ subroutine cone_area_3d ( h, r, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4128,7 +4128,7 @@ subroutine cone_centroid_3d ( r, pc, pt, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4177,7 +4177,7 @@ subroutine cone_volume_3d ( h, r, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4222,7 +4222,7 @@ subroutine conv3d ( axis, theta, n, cor3, cor2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4291,7 +4291,7 @@ function cot_rad ( angle_rad )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4330,7 +4330,7 @@ subroutine cube_shape_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4410,7 +4410,7 @@ subroutine cube_size_3d ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4451,7 +4451,7 @@ function cube01_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4494,7 +4494,7 @@ subroutine cylinder_point_dist_3d ( p1, p2, r, p, distance )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4599,7 +4599,7 @@ subroutine cylinder_point_dist_signed_3d ( p1, p2, r, p, distance )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4695,7 +4695,7 @@ subroutine cylinder_point_inside_3d ( p1, p2, r, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4790,7 +4790,7 @@ subroutine cylinder_point_near_3d ( p1, p2, r, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -4916,7 +4916,7 @@ subroutine cylinder_sample_3d ( p1, p2, r, n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5008,7 +5008,7 @@ subroutine cylinder_volume_3d ( p1, p2, r, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5051,7 +5051,7 @@ function degrees_to_radians ( angle_deg )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5085,7 +5085,7 @@ subroutine direction_pert_3d ( sigma, vbase, seed, vran )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5200,7 +5200,7 @@ subroutine direction_uniform_2d ( seed, vran )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5243,7 +5243,7 @@ subroutine direction_uniform_3d ( seed, vran )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5305,7 +5305,7 @@ subroutine direction_uniform_nd ( dim_num, seed, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5364,7 +5364,7 @@ subroutine disk_point_dist_3d ( pc, r, axis, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5455,7 +5455,7 @@ subroutine dms_to_radians ( degrees, minutes, seconds, radians )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5503,7 +5503,7 @@ subroutine dodec_shape_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5609,7 +5609,7 @@ subroutine dodec_size_3d ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5652,7 +5652,7 @@ subroutine dual_shape_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5836,7 +5836,7 @@ subroutine dual_size_3d ( point_num, edge_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -5935,7 +5935,7 @@ function ellipse_area1 ( a, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -5977,7 +5977,7 @@ function ellipse_area2 ( a, b, c, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -6023,7 +6023,7 @@ function ellipse_area3 ( r1, r2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6066,7 +6066,7 @@ subroutine ellipse_point_dist_2d ( r1, r2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6143,7 +6143,7 @@ subroutine ellipse_point_near_2d ( r1, r2, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6273,7 +6273,7 @@ subroutine ellipse_points_2d ( pc, r1, r2, psi, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6347,7 +6347,7 @@ subroutine ellipse_points_arc_2d ( pc, r1, r2, psi, theta1, theta2, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6434,7 +6434,7 @@ subroutine get_unit ( iunit )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6520,7 +6520,7 @@ subroutine glob2loc_3d ( cospitch, cosroll, cosyaw, sinpitch, sinroll, sinyaw, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6597,7 +6597,7 @@ function halfplane_contains_point_2d ( p1, p2, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6665,7 +6665,7 @@ subroutine halfspace_imp_triangle_int_3d ( a, b, c, d, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6747,7 +6747,7 @@ subroutine halfspace_normal_triangle_int_3d ( pp, normal, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6832,7 +6832,7 @@ subroutine halfspace_triangle_int_3d ( dist1, dist2, dist3, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6939,7 +6939,7 @@ function haversine ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -6981,7 +6981,7 @@ subroutine helix_shape_3d ( a, n, r, theta1, theta2, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7050,7 +7050,7 @@ function hexagon_area_2d ( r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7087,7 +7087,7 @@ function hexagon_contains_point_2d ( v, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7169,7 +7169,7 @@ subroutine hexagon_shape_2d ( angle_deg, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7273,7 +7273,7 @@ subroutine hexagon_vertices_2d ( p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7316,7 +7316,7 @@ function hexagon01_area_2d ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7360,7 +7360,7 @@ function hyperball01_volume ( m )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7410,7 +7410,7 @@ function i4_dedekind_factor ( p, q )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7455,7 +7455,7 @@ subroutine i4_dedekind_sum ( p, q, s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -7506,7 +7506,7 @@ function i4_factorial2 ( n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7565,7 +7565,7 @@ function i4_gcd ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7660,7 +7660,7 @@ function i4_huge ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7699,7 +7699,7 @@ function i4_lcm ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7760,7 +7760,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7807,7 +7807,7 @@ subroutine i4_swap ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7848,7 +7848,7 @@ function i4_uniform ( a, b, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -7966,7 +7966,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8031,7 +8031,7 @@ subroutine i4col_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8114,7 +8114,7 @@ subroutine i4col_find_item ( m, n, a, item, row, col )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8182,7 +8182,7 @@ subroutine i4col_find_pair_wrap ( m, n, a, item1, item2, row, col )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8265,7 +8265,7 @@ subroutine i4col_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8352,7 +8352,7 @@ subroutine i4col_sorted_unique_count ( m, n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8425,7 +8425,7 @@ subroutine i4col_swap ( m, n, a, i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8499,7 +8499,7 @@ subroutine i4row_compare ( m, n, a, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8633,7 +8633,7 @@ subroutine i4row_sort_a ( m, n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8711,7 +8711,7 @@ subroutine i4row_sorted_unique_count ( m, n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8766,7 +8766,7 @@ subroutine i4row_swap ( m, n, a, irow1, irow2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8843,7 +8843,7 @@ subroutine i4vec_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8942,7 +8942,7 @@ subroutine i4vec_indicator ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -8989,7 +8989,7 @@ function i4vec_lcm ( n, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9042,7 +9042,7 @@ subroutine i4vec_sort_heap_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9112,7 +9112,7 @@ subroutine i4vec_sorted_unique ( n, a, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9251,7 +9251,7 @@ subroutine i4vec2_compare ( n, a1, a2, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9321,7 +9321,7 @@ subroutine i4vec2_sort_a ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9401,7 +9401,7 @@ subroutine i4vec2_sorted_unique ( n, a1, a2, unique_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9474,7 +9474,7 @@ subroutine icos_shape ( point_num, edge_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9625,7 +9625,7 @@ subroutine icos_size ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9674,7 +9674,7 @@ function line_exp_is_degenerate_nd ( dim_num, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9721,7 +9721,7 @@ subroutine line_exp_normal_2d ( p1, p2, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9782,7 +9782,7 @@ subroutine line_exp_perp_2d ( p1, p2, p3, p4, flag )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9854,7 +9854,7 @@ subroutine line_exp_point_dist_2d ( p1, p2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -9926,7 +9926,7 @@ subroutine line_exp_point_dist_3d ( p1, p2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10013,7 +10013,7 @@ subroutine line_exp_point_dist_signed_2d ( p1, p2, p, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10087,7 +10087,7 @@ subroutine line_exp_point_near_2d ( p1, p2, p, pn, dist, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10168,7 +10168,7 @@ subroutine line_exp_point_near_3d ( p1, p2, p, pn, dist, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10251,7 +10251,7 @@ subroutine line_exp2imp_2d ( p1, p2, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10327,7 +10327,7 @@ subroutine line_exp2par_2d ( p1, p2, f, g, x0, y0 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10404,7 +10404,7 @@ subroutine line_exp2par_3d ( p1, p2, f, g, h, x0, y0, z0 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10479,7 +10479,7 @@ function line_imp_is_degenerate_2d ( a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10522,7 +10522,7 @@ subroutine line_imp_point_dist_2d ( a, b, c, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10576,7 +10576,7 @@ subroutine line_imp_point_dist_signed_2d ( a, b, c, p, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10635,7 +10635,7 @@ subroutine line_imp2exp_2d ( a, b, c, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10712,7 +10712,7 @@ subroutine line_imp2par_2d ( a, b, c, f, g, x0, y0 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10785,7 +10785,7 @@ subroutine line_par_point_dist_2d ( f, g, x0, y0, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10848,7 +10848,7 @@ subroutine line_par_point_dist_3d ( f, g, h, x0, y0, z0, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10921,7 +10921,7 @@ subroutine line_par_point_near_2d ( f, g, x0, y0, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -10984,7 +10984,7 @@ subroutine line_par_point_near_3d ( f, g, h, x0, y0, z0, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11055,7 +11055,7 @@ subroutine line_par2exp_2d ( f, g, x0, y0, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11118,7 +11118,7 @@ subroutine line_par2exp_3d ( f, g, h, x0, y0, z0, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11185,7 +11185,7 @@ subroutine line_par2imp_2d ( f, g, x0, y0, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11237,7 +11237,7 @@ subroutine lines_exp_angle_3d ( p1, p2, q1, q2, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11316,7 +11316,7 @@ subroutine lines_exp_angle_nd ( dim_num, p1, p2, q1, q2, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11397,7 +11397,7 @@ subroutine lines_exp_dist_3d ( p1, p2, q1, q2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11497,7 +11497,7 @@ subroutine lines_exp_dist_3d_2 ( p1, p2, q1, q2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11624,7 +11624,7 @@ function lines_exp_equal_2d ( p1, p2, q1, q2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11714,7 +11714,7 @@ subroutine lines_exp_int_2d ( p1, p2, q1, q2, ival, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11822,7 +11822,7 @@ subroutine lines_exp_near_3d ( p1, p2, q1, q2, pn, qn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -11950,7 +11950,7 @@ function lines_exp_parallel_2d ( p1, p2, q1, q2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12016,7 +12016,7 @@ function lines_exp_parallel_3d ( p1, p2, q1, q2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12074,7 +12074,7 @@ subroutine lines_imp_angle_2d ( a1, b1, c1, a2, b2, c2, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12141,7 +12141,7 @@ subroutine lines_imp_dist_2d ( a1, b1, c1, a2, b2, c2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12217,7 +12217,7 @@ subroutine lines_imp_int_2d ( a1, b1, c1, a2, b2, c2, ival, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12333,7 +12333,7 @@ subroutine lines_par_angle_2d ( f1, g1, x01, y01, f2, g2, x02, y02, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12404,7 +12404,7 @@ subroutine lines_par_angle_3d ( f1, g1, h1, x01, y01, z01, f2, g2, h2, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12481,7 +12481,7 @@ subroutine lines_par_dist_3d ( f1, g1, h1, x01, y01, z01, f2, g2, h2, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12551,7 +12551,7 @@ subroutine lines_par_int_2d ( f1, g1, x1, y1, f2, g2, x2, y2, t1, t2, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12648,7 +12648,7 @@ subroutine loc2glob_3d ( cospitch, cosroll, cosyaw, sinpitch, sinroll, sinyaw, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12708,7 +12708,7 @@ subroutine l4vec_print ( n, a, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12751,7 +12751,7 @@ subroutine minabs ( x1, y1, x2, y2, x3, y3, xmin, ymin )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12865,7 +12865,7 @@ subroutine minquad ( x1, y1, x2, y2, x3, y3, xmin, ymin )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -12971,7 +12971,7 @@ subroutine octahedron_shape_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13052,7 +13052,7 @@ subroutine octahedron_size_3d ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13114,7 +13114,7 @@ subroutine parallelogram_area_2d ( p, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13175,7 +13175,7 @@ subroutine parallelogram_area_3d ( p, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13236,7 +13236,7 @@ function parallelogram_contains_point_2d ( p1, p2, p3, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13330,7 +13330,7 @@ function parallelogram_contains_point_3d ( p1, p2, p3, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13441,7 +13441,7 @@ subroutine parallelogram_point_dist_3d ( p1, p2, p3, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13539,7 +13539,7 @@ subroutine parabola_ex ( x1, y1, x2, y2, x3, y3, x, y, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13613,7 +13613,7 @@ subroutine parabola_ex2 ( x1, y1, x2, y2, x3, y3, x, y, a, b, c, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13733,7 +13733,7 @@ function parallelepiped_contains_point_3d ( p1, p2, p3, p4, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13831,7 +13831,7 @@ subroutine parallelepiped_point_dist_3d ( p1, p2, p3, p4, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -13915,7 +13915,7 @@ subroutine perm_inverse ( n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14023,7 +14023,7 @@ subroutine plane_exp_grid_3d ( p1, p2, p3, ncor3, line_num, cor3, lines, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14243,7 +14243,7 @@ subroutine plane_exp_normal_3d ( p1, p2, p3, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14307,7 +14307,7 @@ subroutine plane_exp_point_dist_3d ( p1, p2, p3, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14367,7 +14367,7 @@ subroutine plane_exp_pro2 ( p1, p2, p3, n, p, pp )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14445,7 +14445,7 @@ subroutine plane_exp_pro3 ( p1, p2, p3, n, p, pp )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14510,7 +14510,7 @@ subroutine plane_exp_project_3d ( p1, p2, p3, pf, n, po, pp, ivis )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14662,7 +14662,7 @@ subroutine plane_exp2imp_3d ( p1, p2, p3, a, b, c, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14729,7 +14729,7 @@ subroutine plane_exp2normal_3d ( p1, p2, p3, pp, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14798,7 +14798,7 @@ function plane_imp_is_degenerate_3d ( a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14853,7 +14853,7 @@ subroutine plane_imp_line_par_int_3d ( a, b, c, d, x0, y0, z0, f, g, h, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -14969,7 +14969,7 @@ subroutine plane_imp_point_dist_3d ( a, b, c, d, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15032,7 +15032,7 @@ subroutine plane_imp_point_dist_signed_3d ( a, b, c, d, p, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15117,7 +15117,7 @@ subroutine plane_imp_point_near_3d ( a, b, c, d, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15179,7 +15179,7 @@ subroutine plane_imp_segment_near_3d ( p1, p2, a, b, c, d, dist, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15332,7 +15332,7 @@ subroutine plane_imp_triangle_int_3d ( a, b, c, d, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15470,7 +15470,7 @@ subroutine plane_imp_triangle_int_add_3d ( p1, p2, dist1, dist2, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15543,7 +15543,7 @@ subroutine plane_imp_triangle_near_3d ( t, a, b, c, d, dist, near_num, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15681,7 +15681,7 @@ subroutine plane_imp2exp_3d ( a, b, c, d, p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15735,7 +15735,7 @@ subroutine plane_imp2normal_3d ( a, b, c, d, pp, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15823,7 +15823,7 @@ subroutine plane_normal_basis_3d ( pp, normal, pq, pr )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -15903,7 +15903,7 @@ subroutine plane_normal_line_exp_int_3d ( pp, normal, p1, p2, ival, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16022,7 +16022,7 @@ subroutine plane_normal_qr_to_xyz ( pp, normal, pq, pr, n, qr, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -16105,7 +16105,7 @@ subroutine plane_normal_tetrahedron_intersect ( pp, normal, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16232,7 +16232,7 @@ subroutine plane_normal_triangle_int_3d ( pp, normal, t, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16382,7 +16382,7 @@ subroutine plane_normal_uniform_3d ( seed, pp, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16444,7 +16444,7 @@ subroutine plane_normal_uniform_nd ( dim_num, seed, pp, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16515,7 +16515,7 @@ subroutine plane_normal_xyz_to_qr ( pp, normal, pq, pr, n, xyz, qr )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -16585,7 +16585,7 @@ subroutine plane_normal2exp_3d ( pp, normal, p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16643,7 +16643,7 @@ subroutine plane_normal2imp_3d ( pp, normal, a, b, c, d )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16702,7 +16702,7 @@ subroutine planes_imp_angle_3d ( a1, b1, c1, d1, a2, b2, c2, d2, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16788,7 +16788,7 @@ function points_avoid_point_naive_2d ( n, p_set, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16851,7 +16851,7 @@ subroutine points_bisect_line_imp_2d ( p1, p2, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16911,7 +16911,7 @@ subroutine points_bisect_line_par_2d ( p1, p2, f, g, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -16986,7 +16986,7 @@ subroutine points_centroid_2d ( n, p, centroid_index )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17056,7 +17056,7 @@ subroutine points_colin_2d ( p1, p2, p3, colin )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17128,7 +17128,7 @@ subroutine points_colin_3d ( p1, p2, p3, colin )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17190,7 +17190,7 @@ subroutine points_dist_nd ( dim_num, p1, p2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17233,7 +17233,7 @@ subroutine points_hull_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17411,7 +17411,7 @@ subroutine points_plot ( file_name, node_num, node_xy, node_label )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17674,7 +17674,7 @@ subroutine points_point_near_naive_nd ( dim_num, set_num, pset, p, i_min, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17735,7 +17735,7 @@ subroutine polar_to_xy ( r, t, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17780,7 +17780,7 @@ subroutine polygon_1_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -17917,7 +17917,7 @@ subroutine polygon_area_2d ( n, v, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18049,7 +18049,7 @@ subroutine polygon_area_3d ( n, v, area, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18233,7 +18233,7 @@ subroutine polygon_centroid_2d ( n, v, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18394,7 +18394,7 @@ subroutine polygon_centroid_3d ( n, v, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18464,7 +18464,7 @@ subroutine polygon_contains_point_2d ( n, v, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18744,7 +18744,7 @@ subroutine polygon_expand_2d ( n, v, h, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18820,7 +18820,7 @@ subroutine polygon_inrad_data_2d ( n, radin, area, radout, side )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -18887,7 +18887,7 @@ function polygon_is_convex_2d ( n, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19053,7 +19053,7 @@ subroutine polygon_lattice_area_2d ( i, b, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19107,7 +19107,7 @@ subroutine polygon_normal_3d ( n, v, normal )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19185,7 +19185,7 @@ subroutine polygon_outrad_data_2d ( n, radout, area, radin, side )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19304,7 +19304,7 @@ subroutine polygon_point_near_2d ( n, v, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19371,7 +19371,7 @@ subroutine polygon_side_data_2d ( n, side, area, radin, radout )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19452,7 +19452,7 @@ subroutine polygon_solid_angle_3d ( n, v, p, solid_angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19580,7 +19580,7 @@ subroutine polygon_x_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19661,7 +19661,7 @@ subroutine polygon_xx_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19744,7 +19744,7 @@ subroutine polygon_xy_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19827,7 +19827,7 @@ subroutine polygon_y_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19909,7 +19909,7 @@ subroutine polygon_yy_2d ( n, v, result )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -19987,7 +19987,7 @@ subroutine polyhedron_area_3d ( coord, order_max, face_num, node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20099,7 +20099,7 @@ subroutine polyhedron_centroid_3d ( coord, order_max, face_num, node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20235,7 +20235,7 @@ subroutine polyhedron_contains_point_3d ( node_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20335,7 +20335,7 @@ subroutine polyhedron_volume_3d ( coord, order_max, face_num, node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20426,7 +20426,7 @@ subroutine polyhedron_volume_3d_2 ( coord, order_max, face_num, node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20541,7 +20541,7 @@ subroutine polyline_arclength_nd ( dim_num, n, p, s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20606,7 +20606,7 @@ subroutine polyline_index_point_nd ( dim_num, n, p, t, pt )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20696,7 +20696,7 @@ subroutine polyline_length_nd ( dim_num, nk, pk, length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20753,7 +20753,7 @@ subroutine polyline_points_nd ( dim_num, n, p, nt, pt )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20836,7 +20836,7 @@ subroutine polyloop_arclength_nd ( dim_num, nk, pk, sk )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20900,7 +20900,7 @@ subroutine polyloop_length_nd ( dim_num, nk, pk, length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -20960,7 +20960,7 @@ subroutine polyloop_points_nd ( dim_num, nk, pk, nt, pt )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21039,7 +21039,7 @@ subroutine provec ( m, n, base, vecm, vecn, vecnm )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21127,7 +21127,7 @@ subroutine pyramid_volume_3d ( h, s, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21172,7 +21172,7 @@ function pyramid01_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21213,7 +21213,7 @@ subroutine quad_area_2d ( q, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21271,7 +21271,7 @@ subroutine quad_area2_2d ( q, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21326,7 +21326,7 @@ subroutine quad_area_3d ( q, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21375,7 +21375,7 @@ subroutine quad_contains_point_2d ( q, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21455,7 +21455,7 @@ subroutine quad_convex_random ( seed, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -21522,7 +21522,7 @@ subroutine quad_point_dist_2d ( q, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21591,7 +21591,7 @@ subroutine quad_point_dist_signed_2d ( q, p, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21699,7 +21699,7 @@ subroutine quad_point_near_2d ( q, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21774,7 +21774,7 @@ function r8_acos ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -21819,7 +21819,7 @@ function r8_asin ( s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21871,7 +21871,7 @@ function r8_atan ( y, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -21953,7 +21953,7 @@ function r8_cosd ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -21988,7 +21988,7 @@ function r8_cotd ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22023,7 +22023,7 @@ function r8_cscd ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22069,7 +22069,7 @@ function r8_huge ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22098,7 +22098,7 @@ function r8_is_int ( r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22165,7 +22165,7 @@ function r8_modp ( x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22231,7 +22231,7 @@ function r8_normal_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22304,7 +22304,7 @@ function r8_pi ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22339,7 +22339,7 @@ function r8_sign_opposite_strict ( r1, r2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22374,7 +22374,7 @@ function r8_sind ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22409,7 +22409,7 @@ function r8_secd ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22444,7 +22444,7 @@ subroutine r8_swap ( x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22478,7 +22478,7 @@ function r8_tand ( degrees )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22522,7 +22522,7 @@ function r8_uniform ( a, b, seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22598,7 +22598,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22698,7 +22698,7 @@ subroutine r82vec_permute ( n, p, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22808,7 +22808,7 @@ subroutine r82vec_sort_heap_index_a ( n, a, indx )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22914,7 +22914,7 @@ subroutine r8ge_det ( n, a, pivot, det )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -22972,7 +22972,7 @@ subroutine r8ge_fa ( n, a, pivot, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23093,7 +23093,7 @@ subroutine r8ge_sl ( n, a, pivot, b, job )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23198,7 +23198,7 @@ function r8mat_det_2d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23239,7 +23239,7 @@ function r8mat_det_3d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23273,7 +23273,7 @@ function r8mat_det_4d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23321,7 +23321,7 @@ function r8mat_det_5d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23391,7 +23391,7 @@ subroutine r8mat_inverse_2d ( a, b, det )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23453,7 +23453,7 @@ subroutine r8mat_inverse_3d ( a, b, det )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23516,7 +23516,7 @@ subroutine r8mat_solve ( n, rhs_num, a, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23623,7 +23623,7 @@ subroutine r8mat_solve_2d ( a, b, det, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23774,7 +23774,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -23907,7 +23907,7 @@ subroutine r8vec_any_normal ( dim_num, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24005,7 +24005,7 @@ subroutine r8vec_bracket ( n, x, xval, left, right )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24070,7 +24070,7 @@ function r8vec_cross_product_2d ( v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24110,7 +24110,7 @@ function r8vec_cross_product_affine_2d ( v0, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24162,7 +24162,7 @@ subroutine r8vec_cross_product_3d ( v1, v2, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24213,7 +24213,7 @@ subroutine r8vec_cross_product_affine_3d ( v0, v1, v2, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24257,7 +24257,7 @@ function r8vec_distance ( dim_num, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24300,7 +24300,7 @@ function r8vec_dot_product ( dim_num, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24337,7 +24337,7 @@ function r8vec_dot_product_affine ( n, v0, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24379,7 +24379,7 @@ function r8vec_eq ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24426,7 +24426,7 @@ function r8vec_gt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24485,7 +24485,7 @@ function r8vec_lt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24543,7 +24543,7 @@ function r8vec_norm ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24588,7 +24588,7 @@ function r8vec_norm_affine ( n, v0, v1 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24642,7 +24642,7 @@ subroutine r8vec_normal_01 ( n, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24826,7 +24826,7 @@ function r8vec_normsq ( n, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24871,7 +24871,7 @@ function r8vec_normsq_affine ( n, v0, v1 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24923,7 +24923,7 @@ subroutine r8vec_polarize ( n, a, p, a_normal, a_parallel )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -24990,7 +24990,7 @@ function r8vec_scalar_triple_product ( v1, v2, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25035,7 +25035,7 @@ subroutine r8vec_swap ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25078,7 +25078,7 @@ subroutine r8vec_uniform_01 ( n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25158,7 +25158,7 @@ subroutine r8vec_uniform_ab ( n, a, b, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25238,7 +25238,7 @@ subroutine r8vec_uniform_unit ( m, seed, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25300,7 +25300,7 @@ subroutine radec_distance_3d ( ra1, dec1, ra2, dec2, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25379,7 +25379,7 @@ subroutine radec_to_xyz ( ra, dec, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25424,7 +25424,7 @@ function radians_to_degrees ( angle_rad )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25458,7 +25458,7 @@ subroutine radians_to_dms ( angle_rad, degrees, minutes, seconds )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25512,7 +25512,7 @@ subroutine rotation_axis_vector_3d ( axis, angle, v, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25623,7 +25623,7 @@ subroutine rtp_to_xyz ( r, theta, phi, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25665,7 +25665,7 @@ subroutine segment_contains_point_1d ( p1, p2, p, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25728,7 +25728,7 @@ subroutine segment_contains_point_2d ( p1, p2, p, u )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25814,7 +25814,7 @@ subroutine segment_point_coords_2d ( p1, p2, p, s, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25899,7 +25899,7 @@ subroutine segment_point_coords_3d ( p1, p2, p, s, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -25972,7 +25972,7 @@ subroutine segment_point_dist_2d ( p1, p2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26046,7 +26046,7 @@ subroutine segment_point_dist_3d ( p1, p2, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26120,7 +26120,7 @@ subroutine segment_point_near_2d ( p1, p2, p, pn, dist, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26200,7 +26200,7 @@ subroutine segment_point_near_3d ( p1, p2, p, pn, dist, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26284,7 +26284,7 @@ subroutine segments_curvature_2d ( p1, p2, p3, curvature )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26355,7 +26355,7 @@ subroutine segments_dist_2d ( p1, p2, q1, q2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26478,7 +26478,7 @@ subroutine segments_dist_3d ( p1, p2, q1, q2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26635,7 +26635,7 @@ subroutine segments_dist_3d_old ( p1, p2, q1, q2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26731,7 +26731,7 @@ subroutine segments_int_1d ( p1, p2, q1, q2, dist, r1, r2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26796,7 +26796,7 @@ subroutine segments_int_2d ( p1, p2, q1, q2, flag, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26879,7 +26879,7 @@ subroutine shape_point_dist_2d ( pc, p1, side_num, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -26985,7 +26985,7 @@ subroutine shape_point_near_2d ( pc, p1, side_num, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27101,7 +27101,7 @@ subroutine shape_print_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27187,7 +27187,7 @@ subroutine shape_ray_int_2d ( pc, p1, side_num, pa, pb, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27328,7 +27328,7 @@ subroutine simplex_lattice_layer_point_next ( n, c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27462,7 +27462,7 @@ subroutine simplex_lattice_point_next ( n, c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27567,7 +27567,7 @@ subroutine simplex01_lattice_point_num_nd ( d, s, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27618,7 +27618,7 @@ subroutine simplex01_volume_nd ( dim_num, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27663,7 +27663,7 @@ subroutine simplex_volume_nd ( dim_num, a, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27736,7 +27736,7 @@ function sin_power_int ( a, b, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27821,7 +27821,7 @@ subroutine soccer_shape_3d ( point_num, face_num, face_order_max, point_coord, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -27988,7 +27988,7 @@ subroutine soccer_size_3d ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28041,7 +28041,7 @@ subroutine sort_heap_external ( n, indx, i, j, isgn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28233,7 +28233,7 @@ subroutine sphere_cap_area_2d ( r, h, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28295,7 +28295,7 @@ subroutine sphere_cap_area_3d ( r, h, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28346,7 +28346,7 @@ subroutine sphere_cap_area_nd ( dim_num, r, h, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28463,7 +28463,7 @@ subroutine sphere_cap_volume_2d ( r, h, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28529,7 +28529,7 @@ subroutine sphere_cap_volume_3d ( r, h, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28603,7 +28603,7 @@ subroutine sphere_cap_volume_nd ( dim_num, r, h, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28688,7 +28688,7 @@ subroutine sphere_dia2imp_3d ( p1, p2, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28738,7 +28738,7 @@ subroutine sphere_distance_xyz ( xyz1, xyz2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28817,7 +28817,7 @@ subroutine sphere_distance1 ( lat1, lon1, lat2, lon2, r, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28880,7 +28880,7 @@ subroutine sphere_distance2 ( lat1, lon1, lat2, lon2, r, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -28944,7 +28944,7 @@ subroutine sphere_distance3 ( lat1, lon1, lat2, lon2, r, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29016,7 +29016,7 @@ subroutine sphere_exp_contains_point_3d ( p1, p2, p3, p4, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29098,7 +29098,7 @@ subroutine sphere_exp_point_near_3d ( p1, p2, p3, p4, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29167,7 +29167,7 @@ subroutine sphere_exp2imp_3d ( p1, p2, p3, p4, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29220,7 +29220,7 @@ subroutine sphere_exp2imp_nd ( n, p, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29296,7 +29296,7 @@ subroutine sphere_imp_area_3d ( r, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29347,7 +29347,7 @@ subroutine sphere_imp_area_nd ( dim_num, r, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29389,7 +29389,7 @@ subroutine sphere_imp_contains_point_3d ( r, pc, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29449,7 +29449,7 @@ subroutine sphere_imp_line_project_3d ( r, pc, n, p, maxpnt2, n2, pp, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29626,7 +29626,7 @@ subroutine sphere_imp_local2xyz_3d ( r, pc, theta, phi, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29681,7 +29681,7 @@ subroutine sphere_imp_point_near_3d ( r, pc, p, pn )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29740,7 +29740,7 @@ subroutine sphere_imp_point_project_3d ( r, pc, p, pp )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29801,7 +29801,7 @@ subroutine sphere_imp_volume_3d ( r, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29853,7 +29853,7 @@ subroutine sphere_imp_volume_nd ( dim_num, r, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29902,7 +29902,7 @@ subroutine sphere_imp_zone_area_3d ( r, h1, h2, area  )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -29962,7 +29962,7 @@ subroutine sphere_imp_zone_volume_3d ( r, h1, h2, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30029,7 +30029,7 @@ subroutine sphere_imp2exp_3d ( r, pc, p1, p2, p3, p4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30104,7 +30104,7 @@ function sphere_k ( dim_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30168,7 +30168,7 @@ subroutine sphere_triangle_angles_to_area ( r, a, b, c, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30208,7 +30208,7 @@ subroutine sphere_triangle_sides_to_angles ( r, as, bs, cs, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30283,7 +30283,7 @@ subroutine sphere_triangle_vertices_to_angles ( r, v1, v2, v3, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30348,7 +30348,7 @@ subroutine sphere_triangle_vertices_to_area ( r, v1, v2, v3, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30429,7 +30429,7 @@ subroutine sphere_triangle_vertices_to_centroid ( r, v1, v2, v3, vs )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30489,7 +30489,7 @@ subroutine sphere_triangle_vertices_to_orientation ( a, b, c, o )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30553,7 +30553,7 @@ subroutine sphere_triangle_vertices_to_sides ( r, v1, v2, v3, as, bs, cs )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30621,7 +30621,7 @@ function sphere01_area_nd ( dim_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30697,7 +30697,7 @@ subroutine sphere01_area_values ( n_data, n, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -30808,7 +30808,7 @@ subroutine sphere01_sample_2d ( seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30855,7 +30855,7 @@ subroutine sphere01_sample_3d ( seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30935,7 +30935,7 @@ subroutine sphere01_sample_3d_2 ( seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -30997,7 +30997,7 @@ subroutine sphere01_sample_nd ( dim_num, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31061,7 +31061,7 @@ subroutine sphere01_sample_nd_2 ( dim_num, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31118,7 +31118,7 @@ subroutine sphere01_sample_nd_3 ( dim_num, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31192,7 +31192,7 @@ function sphere01_volume_nd ( dim_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31272,7 +31272,7 @@ subroutine sphere01_volume_values ( n_data, n, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -31377,7 +31377,7 @@ subroutine sphere01_distance_xyz ( xyz1, xyz2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31454,7 +31454,7 @@ function sphere01_polygon_area ( n, lat, lon )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31606,7 +31606,7 @@ subroutine sphere01_triangle_angles_to_area ( a, b, c, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31643,7 +31643,7 @@ subroutine sphere01_triangle_sides_to_angles ( as, bs, cs, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31715,7 +31715,7 @@ subroutine sphere01_triangle_vertices_to_angles ( v1, v2, v3, a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31777,7 +31777,7 @@ subroutine sphere01_triangle_vertices_to_area ( v1, v2, v3, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31855,7 +31855,7 @@ subroutine sphere01_triangle_vertices_to_centroid ( v1, v2, v3, vs )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31899,7 +31899,7 @@ subroutine sphere01_triangle_vertices_to_midpoints ( v1, v2, v3, m1, m2, m3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -31947,7 +31947,7 @@ subroutine sphere01_triangle_vertices_to_sides ( v1, v2, v3, as, bs, cs )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32019,7 +32019,7 @@ subroutine string_2d ( nvec, p1, p2, string_num, order, string )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32258,7 +32258,7 @@ subroutine super_ellipse_points_2d ( pc, r1, r2, expo, psi, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32358,7 +32358,7 @@ subroutine tetrahedron_barycentric_3d ( tetra, p, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32429,7 +32429,7 @@ subroutine tetrahedron_centroid_3d ( tetra, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32481,7 +32481,7 @@ subroutine tetrahedron_circumsphere_3d ( tetra, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32564,7 +32564,7 @@ subroutine tetrahedron_contains_point_3d ( tetra, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32674,7 +32674,7 @@ subroutine tetrahedron_edge_length_3d ( tetra, edge_length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32724,7 +32724,7 @@ subroutine tetrahedron_face_angles_3d ( tetra, angles )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32782,7 +32782,7 @@ subroutine tetrahedron_face_areas_3d ( tetra, areas )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32847,7 +32847,7 @@ subroutine tetrahedron_insphere_3d ( tetra, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -32965,7 +32965,7 @@ subroutine tetrahedron_lattice_layer_point_next ( c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33120,7 +33120,7 @@ subroutine tetrahedron_lattice_point_next ( c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33226,7 +33226,7 @@ subroutine tetrahedron_quality1_3d ( tetra, quality )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33278,7 +33278,7 @@ subroutine tetrahedron_quality2_3d ( tetra, quality2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33341,7 +33341,7 @@ subroutine tetrahedron_quality3_3d ( tetra, quality3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33437,7 +33437,7 @@ subroutine tetrahedron_quality4_3d ( tetra, quality4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33589,7 +33589,7 @@ subroutine tetrahedron_rhombic_shape_3d ( point_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33689,7 +33689,7 @@ subroutine tetrahedron_rhombic_size_3d ( point_num, edge_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33842,7 +33842,7 @@ subroutine tetrahedron_shape_3d ( point_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -33920,7 +33920,7 @@ subroutine tetrahedron_size_3d ( point_num, edge_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34000,7 +34000,7 @@ subroutine tetrahedron_volume_3d ( tetra, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34092,7 +34092,7 @@ function tetrahedron01_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -34146,7 +34146,7 @@ subroutine tmat_init ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34198,7 +34198,7 @@ subroutine tmat_mxm ( a, b, c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34253,7 +34253,7 @@ subroutine tmat_mxp ( a, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34298,7 +34298,7 @@ subroutine tmat_mxp2 ( a, n, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34351,7 +34351,7 @@ subroutine tmat_mxv ( a, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34396,7 +34396,7 @@ subroutine tmat_rot_axis ( a, angle, axis, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34475,7 +34475,7 @@ subroutine tmat_rot_vector ( a, angle, axis, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34565,7 +34565,7 @@ subroutine tmat_scale ( a, s, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34617,7 +34617,7 @@ subroutine tmat_shear ( a, axis, s, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34695,7 +34695,7 @@ subroutine tmat_trans ( a, t, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34748,7 +34748,7 @@ function torus_area_3d ( r1, r2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34788,7 +34788,7 @@ subroutine torus_volume_3d ( r1, r2, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34827,7 +34827,7 @@ subroutine tp_to_xyz ( theta, phi, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34871,7 +34871,7 @@ subroutine triangle_angles_2d ( t, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -34948,7 +34948,7 @@ subroutine triangle_angles_3d ( t, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35030,7 +35030,7 @@ subroutine triangle_area_2d ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35074,7 +35074,7 @@ subroutine triangle_area_3d ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35131,7 +35131,7 @@ subroutine triangle_area_3d_2 ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35203,7 +35203,7 @@ subroutine triangle_area_3d_3 ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35272,7 +35272,7 @@ subroutine triangle_area_heron ( s, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35336,7 +35336,7 @@ subroutine triangle_area_vector_3d ( t, area_vector )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35394,7 +35394,7 @@ subroutine triangle_barycentric_2d ( t, p, xsi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35482,7 +35482,7 @@ subroutine triangle_centroid_2d ( t, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35536,7 +35536,7 @@ subroutine triangle_centroid_3d ( t, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35590,7 +35590,7 @@ subroutine triangle_circumcenter_2d ( t, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35663,7 +35663,7 @@ subroutine triangle_circumcenter_2d_2 ( t, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35739,7 +35739,7 @@ subroutine triangle_circumcenter ( n, t, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35808,7 +35808,7 @@ subroutine triangle_circumcircle_2d ( t, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35896,7 +35896,7 @@ subroutine triangle_circumcircle_2d_2 ( t, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -35971,7 +35971,7 @@ subroutine triangle_circumradius_2d ( t, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36043,7 +36043,7 @@ subroutine triangle_contains_line_exp_3d ( t, p1, p2, inside, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36209,7 +36209,7 @@ subroutine triangle_contains_line_par_3d ( t, p0, pd, inside, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36409,7 +36409,7 @@ subroutine triangle_contains_point_2d_1 ( t, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36465,7 +36465,7 @@ subroutine triangle_contains_point_2d_2 ( t, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36534,7 +36534,7 @@ subroutine triangle_contains_point_2d_3 ( t, p, inside )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36603,7 +36603,7 @@ subroutine triangle_diameter_2d ( t, diameter )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36687,7 +36687,7 @@ subroutine triangle_edge_length_2d ( t, edge_length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36750,7 +36750,7 @@ subroutine triangle_gridpoints_2d ( t, sub_num, grid_max, grid_num, g )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36842,7 +36842,7 @@ subroutine triangle_incenter_2d ( t, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36908,7 +36908,7 @@ subroutine triangle_incircle_2d ( t, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -36984,7 +36984,7 @@ subroutine triangle_inradius_2d ( t, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37051,7 +37051,7 @@ function triangle_is_degenerate_nd ( dim_num, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37111,7 +37111,7 @@ subroutine triangle_lattice_layer_point_next ( c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37219,7 +37219,7 @@ subroutine triangle_lattice_point_next ( c, v, more )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37298,7 +37298,7 @@ subroutine triangle_line_imp_int_2d ( t, a, b, c, int_num, pint )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37389,7 +37389,7 @@ function triangle_orientation_2d ( t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37458,7 +37458,7 @@ subroutine triangle_orthocenter_2d ( t, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37535,7 +37535,7 @@ subroutine triangle_point_dist_2d ( t, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37754,7 +37754,7 @@ subroutine triangle_point_dist_3d ( t, p, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Author:
 !
@@ -37796,7 +37796,7 @@ subroutine triangle_point_dist_signed_2d ( t, p, dist_signed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37864,7 +37864,7 @@ subroutine triangle_point_near_2d ( t, p, pn, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -37937,7 +37937,7 @@ subroutine triangle_quality_2d ( t, quality )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38005,7 +38005,7 @@ subroutine triangle_right_lattice_point_num_2d ( a, b, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38039,7 +38039,7 @@ subroutine triangle_sample ( t, n, seed, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38153,7 +38153,7 @@ subroutine triangle01_lattice_point_num_2d ( s, n )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38193,7 +38193,7 @@ subroutine triangle_xsi_to_xy_2d ( t, xsi, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38231,7 +38231,7 @@ subroutine triangle_xy_to_xsi_2d ( t, p, xsi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38296,7 +38296,7 @@ subroutine truncated_octahedron_shape_3d ( point_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38402,7 +38402,7 @@ subroutine truncated_octahedron_size_3d ( point_num, edge_num, face_num, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38451,7 +38451,7 @@ subroutine tube_2d ( dist, n, p, p1, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38590,7 +38590,7 @@ subroutine vector_directions_nd ( dim_num, v, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38648,7 +38648,7 @@ subroutine vector_rotate_2d ( v, angle, w )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38694,7 +38694,7 @@ subroutine vector_rotate_3d ( v1, axis, angle, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38795,7 +38795,7 @@ subroutine vector_rotate_base_2d ( p1, pb, angle, p2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38845,7 +38845,7 @@ subroutine vector_separation_nd ( dim_num, v1, v2, theta )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38893,7 +38893,7 @@ subroutine vector_unit_nd ( dim_num, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38947,7 +38947,7 @@ function voxels_dist_l1_nd ( dim_num, v1, v2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -38995,7 +38995,7 @@ subroutine voxels_line_3d ( v1, v2, n, v )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39142,7 +39142,7 @@ subroutine voxels_region_3d ( list_max, nx, ny, nz, ishow, list_num, list, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39427,7 +39427,7 @@ subroutine voxels_step_3d ( v1, v2, inc, jnc, knc, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39567,7 +39567,7 @@ function wedge01_volume ( )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -39596,7 +39596,7 @@ subroutine xy_to_polar ( xy, r, t )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39649,7 +39649,7 @@ subroutine xyz_to_radec ( p, ra, dec )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39718,7 +39718,7 @@ subroutine xyz_to_rtp ( xyz, r, theta, phi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -39778,7 +39778,7 @@ subroutine xyz_to_tp ( xyz, theta, phi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

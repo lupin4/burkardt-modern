@@ -1,6 +1,6 @@
 !> sphere_llt_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine sphere_llt_grid_display ( ng, xg, line_num, line_data, prefix )
@@ -16,7 +16,7 @@ subroutine sphere_llt_grid_display ( ng, xg, line_num, line_data, prefix )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -136,7 +136,7 @@ subroutine sphere_llt_grid_line_count ( lat_num, long_num, line_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -182,7 +182,7 @@ subroutine sphere_llt_grid_lines ( lat_num, long_num, line_num, line )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -306,7 +306,7 @@ subroutine sphere_llt_grid_point_count ( lat_num, long_num, point_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -347,7 +347,7 @@ subroutine sphere_llt_grid_points ( r, pc, lat_num, long_num, point_num, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

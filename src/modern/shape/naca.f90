@@ -1,6 +1,6 @@
 !> naca — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine naca4_cambered ( m, p, t, c, n, xc, xu, yu, xl, yl )
@@ -11,7 +11,7 @@ subroutine naca4_cambered ( m, p, t, c, n, xc, xu, yu, xl, yl )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -118,7 +118,7 @@ subroutine naca4_symmetric ( t, c, n, x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -185,7 +185,7 @@ subroutine r8vec_linspace ( n, a, b, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -239,7 +239,7 @@ function r8vec_max ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -282,7 +282,7 @@ function r8vec_min ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

@@ -1,6 +1,6 @@
 !> sphere_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function arc_cosine ( c )
@@ -19,7 +19,7 @@ function arc_cosine ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -64,7 +64,7 @@ function arc_sine ( s )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -116,7 +116,7 @@ function atan4 ( y, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -211,7 +211,7 @@ subroutine icos_shape ( point_num, edge_num, face_num, face_order_max, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -361,7 +361,7 @@ subroutine icos_num ( point_num, edge_num, face_num, face_order_max )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -423,7 +423,7 @@ function r8_uniform_01 ( seed )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -508,7 +508,7 @@ function r8vec_diff_norm ( n, a, b )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -553,7 +553,7 @@ function r8vec_norm ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -602,7 +602,7 @@ subroutine r8vec_polarize ( n, a, p, a_normal, a_parallel )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -657,7 +657,7 @@ subroutine sphere_cubed_ijk_to_xyz ( n, i, j, k, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -732,7 +732,7 @@ subroutine sphere_cubed_line_num ( n, line_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -803,7 +803,7 @@ subroutine sphere_cubed_points ( n, ns, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -870,7 +870,7 @@ subroutine sphere_cubed_points_face ( n, i1, j1, k1, i2, j2, k2, ns, xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -989,7 +989,7 @@ subroutine sphere_cubed_point_num ( n, ns )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1032,7 +1032,7 @@ subroutine sphere_distance_xyz ( xyz1, xyz2, dist )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1109,7 +1109,7 @@ subroutine sphere_grid_q4 ( lat_num, long_num, rectangle_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1259,7 +1259,7 @@ subroutine sphere_grid_t3 ( lat_num, long_num, triangle_node )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1420,7 +1420,7 @@ subroutine sphere_icos_edge_num ( factor, edge_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1478,7 +1478,7 @@ subroutine sphere_icos_face_num ( factor, face_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1536,7 +1536,7 @@ subroutine sphere_icos_point_num ( factor, point_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1607,7 +1607,7 @@ subroutine sphere_icos1_points ( factor, node_num, node_xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -1772,7 +1772,7 @@ subroutine sphere_icos2_points ( factor, node_num, node_xyz )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2001,7 +2001,7 @@ subroutine sphere_line_project ( r, pc, n, p, maxpnt2, n2, pp, theta_min, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2169,7 +2169,7 @@ subroutine sphere_ll_lines ( lat_num, long_num, line_num, line )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2293,7 +2293,7 @@ subroutine sphere_ll_line_num ( lat_num, long_num, line_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2331,7 +2331,7 @@ subroutine sphere_ll_points ( r, pc, lat_num, long_num, point_num, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2423,7 +2423,7 @@ subroutine sphere_ll_point_num ( lat_num, long_num, point_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2464,7 +2464,7 @@ subroutine sphere_llq_lines ( lat_num, long_num, line_num, line )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2562,7 +2562,7 @@ subroutine sphere_llq_line_num ( lat_num, long_num, line_num )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2607,7 +2607,7 @@ subroutine sphere_spiralpoints ( r, pc, n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -2683,7 +2683,7 @@ subroutine sphere_unit_sample ( n, seed, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !

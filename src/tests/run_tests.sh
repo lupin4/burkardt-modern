@@ -86,4 +86,17 @@ else
   fail=1
 fi
 
+# --- 3. r8tris2 quiet (modern only) ----------------------------------------
+# Mirrors forGeo ed49aa9: bad input returns 0 triangles, prints nothing, never
+# stops. src/original keeps Burkardt's print-and-STOP, so it is not run here.
+for f in geompack triangulation; do
+  $FC -O2 -std=f2018 -fno-underscoring -w -o "build/tests/q_$f"     src/tests/validate_r8tris2_quiet.f90 "build/modern/triangulation/$f.o"
+  q_rc=0; "build/tests/q_$f" > "build/tests/q_$f.out" || q_rc=$?
+  if [ "$q_rc" -ne 0 ] || [ -s "build/tests/q_$f.out" ]; then
+    echo "R8TRIS2 QUIET FAIL ($f): exit $q_rc, $(wc -c < "build/tests/q_$f.out") stdout bytes"; fail=1
+  else
+    echo "R8TRIS2 QUIET PASS ($f)"
+  fi
+done
+
 exit "$fail"

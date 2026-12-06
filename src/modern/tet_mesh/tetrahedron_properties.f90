@@ -1,6 +1,6 @@
 !> tetrahedron_properties — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 function r8_acos ( c )
@@ -19,7 +19,7 @@ function r8_acos ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -56,7 +56,7 @@ subroutine r8_swap ( x, y )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -90,7 +90,7 @@ function r8mat_det_4d ( a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -138,7 +138,7 @@ subroutine r8mat_solve ( n, rhs_num, a, info )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -236,7 +236,7 @@ subroutine r8vec_angle_3d ( u, v, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -295,7 +295,7 @@ subroutine r8vec_cross_3d ( v1, v2, v3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -330,7 +330,7 @@ function r8vec_length ( dim_num, x )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -366,7 +366,7 @@ subroutine tetrahedron_centroid ( tetra, centroid )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -416,7 +416,7 @@ subroutine tetrahedron_circumsphere ( tetra, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -489,7 +489,7 @@ subroutine tetrahedron_dihedral_angles ( tetra, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -551,7 +551,7 @@ subroutine tetrahedron_edges ( tetra, ab, ac, ad, bc, bd, cd )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -594,7 +594,7 @@ subroutine tetrahedron_edge_length ( tetra, edge_length )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -641,7 +641,7 @@ subroutine tetrahedron_face_angles ( tetra, angles )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -699,7 +699,7 @@ subroutine tetrahedron_face_areas ( tetra, areas )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -764,7 +764,7 @@ subroutine tetrahedron_insphere ( tetra, r, pc )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -854,7 +854,7 @@ subroutine tetrahedron_quality1 ( tetra, quality )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -906,7 +906,7 @@ subroutine tetrahedron_quality2 ( tetra, quality2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -969,7 +969,7 @@ subroutine tetrahedron_quality3 ( tetra, quality3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1058,7 +1058,7 @@ subroutine tetrahedron_quality4 ( tetra, quality4 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1194,7 +1194,7 @@ subroutine tetrahedron_solid_angles ( tetra, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1244,7 +1244,7 @@ subroutine tetrahedron_volume ( tetra, volume )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1289,7 +1289,7 @@ subroutine triangle_angles_3d ( t, angle )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1363,7 +1363,7 @@ subroutine triangle_area_3d ( t, area )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

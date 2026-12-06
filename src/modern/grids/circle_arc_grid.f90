@@ -1,6 +1,6 @@
 !> circle_arc_grid — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine circle_arc_grid ( r, c, a, n, xy )
@@ -11,7 +11,7 @@ subroutine circle_arc_grid ( r, c, a, n, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license. 
+!    This code is distributed under the MIT license. 
 !
 !  Modified:
 !
@@ -77,7 +77,7 @@ subroutine r82vec_print_part ( n, a, max_print, title )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !

@@ -1,6 +1,6 @@
 !> geompack — Modern Fortran 2018
 !>
-!> Modernized from John Burkardt's original (GNU LGPL).
+!> Modernized from John Burkardt's original (licence per routine header: MIT, or GNU LGPL where still marked).
 !> Standalone routines (no module wrapping) for clean C symbol names.
 
 subroutine alpha_measure ( n, z, triangle_order, triangle_num, triangle_node, &
@@ -26,7 +26,7 @@ subroutine alpha_measure ( n, z, triangle_order, triangle_num, triangle_node, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -195,7 +195,7 @@ function angle_rad_2d ( p1, p2, p3 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -386,7 +386,7 @@ function i4_modp ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -433,7 +433,7 @@ subroutine i4_swap ( i, j )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -491,7 +491,7 @@ function i4_wrap ( ival, ilo, ihi )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -554,7 +554,7 @@ subroutine i4vec_heap_d ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -653,7 +653,7 @@ subroutine i4vec_sort_heap_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -723,7 +723,7 @@ subroutine i4vec_sorted_unique ( n, a, nuniq )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -865,7 +865,7 @@ subroutine perm_check ( n, p, ierror )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -923,7 +923,7 @@ subroutine perm_inverse ( n, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1040,7 +1040,7 @@ subroutine points_delaunay_naive_2d ( node_num, node_xy, maxtri, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1157,7 +1157,7 @@ subroutine points_hull_2d ( node_num, node_xy, hull_num, hull )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1340,7 +1340,7 @@ subroutine quad_convex_random ( seed, xy )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1411,7 +1411,7 @@ function r8_acos ( c )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1470,7 +1470,7 @@ subroutine r82vec_part_quick_a ( n, a, l, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1587,7 +1587,7 @@ subroutine r82vec_permute ( n, a, p )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1709,7 +1709,7 @@ subroutine r82vec_sort_heap_index_a ( n, a, indx )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1816,7 +1816,7 @@ subroutine r82vec_sort_quick_a ( n, a )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -1930,7 +1930,7 @@ subroutine r8mat_uniform_01 ( m, n, seed, r )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2104,6 +2104,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
   tol = 100.0D+00 * epsilon ( tol )
 
   ierr = 0
+  triangle_num = 0
 !
 !  Sort the vertices by increasing (x,y).
 !
@@ -2135,13 +2136,6 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
     end do
 
     if ( k == 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a,i8)' ) '  Fails for point number I = ', i
-      write ( *, '(a,i8)' ) '  M = ', m
-      write ( *, '(a,i8)' ) '  M1 = ', m1
-      write ( *, '(a,2g14.6)' ) '  X,Y(M)  = ', node_xy(1:2,m)
-      write ( *, '(a,2g14.6)' ) '  X,Y(M1) = ', node_xy(1:2,m1)
       ierr = 224
       return
     end if
@@ -2158,8 +2152,6 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
   do
 
     if ( node_num < j ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
       ierr = 225
       return
     end if
@@ -2293,9 +2285,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
 
       if ( node_num < top ) then
         ierr = 8
-        write ( *, '(a)' ) ' '
-        write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-        write ( *, '(a)' ) '  Stack overflow.'
+        triangle_num = 0
         return
       end if
 
@@ -2317,9 +2307,7 @@ subroutine r8tris2 ( node_num, node_xy, triangle_num, triangle_node, &
       triangle_node, triangle_neighbor, stack, ierr )
 
     if ( ierr /= 0 ) then
-      write ( *, '(a)' ) ' '
-      write ( *, '(a)' ) 'R8TRIS2 - Fatal error!'
-      write ( *, '(a)' ) '  Error return from SWAPEC.'
+      triangle_num = 0
       return
     end if
 
@@ -2346,7 +2334,7 @@ function r8vec_eq ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2393,7 +2381,7 @@ function r8vec_gt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2452,7 +2440,7 @@ function r8vec_lt ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2502,7 +2490,7 @@ subroutine r8vec_swap ( n, a1, a2 )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2812,7 +2800,7 @@ subroutine triangle_circumcenter_2d ( t, center )
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -2865,7 +2853,7 @@ subroutine triangulation_order3_plot ( file_name, node_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
@@ -3258,7 +3246,7 @@ subroutine triangulation_order3_print ( node_num, triangle_num, node_xy, &
 !
 !  Licensing:
 !
-!    This code is distributed under the GNU LGPL license.
+!    This code is distributed under the MIT license.
 !
 !  Modified:
 !
